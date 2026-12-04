@@ -1,0 +1,471 @@
+# Chapter 01 — The Time We Waste Criticising Others
+
+*The hidden cost of judging, mocking, gossiping and constantly discussing other people's lives.*
+
+## Page 1 of 15 — The Invisible Expense
+
+Imagine that you are sitting with a group of people. Someone walks past wearing unusual clothes. One person notices and laughs. Another adds a comment. A third person starts discussing that person's appearance, behaviour and personality.
+
+Five minutes pass. Then ten. Then perhaps twenty. Eventually, the conversation ends. Everyone returns to their respective lives.
+
+But consider one question: **What did anyone actually gain from those twenty minutes?**
+
+Did the person become more intelligent? Did their knowledge increase? Did they solve a problem? Did they improve their future? Perhaps not.
+
+Twenty minutes disappeared into a conversation that produced no meaningful result.
+
+This is one of the most ordinary ways human beings waste their time: by unnecessarily occupying their minds with other people's lives.
+
+The problem is not that we notice other people. Observation is natural and necessary. We learn from others, understand social situations and recognise harmful behaviour.
+
+The problem begins when observation becomes pointless criticism.
+
+We spend time discussing people who are not present, judging decisions we do not fully understand, and making conclusions based on information that may be incomplete.
+
+And while we are busy examining somebody else's life, our own lives continue moving.
+
+Time does not wait for a better conversation.
+
+## Page 2 of 15 — The Mathematics of Mockery
+
+Let us examine a simple example.
+
+Suppose a person spends 50 seconds making fun of someone. What has that person gained? Perhaps a moment of entertainment. Perhaps approval from friends. Perhaps a temporary feeling of superiority.
+
+But what has actually changed?
+
+- The person being mocked may feel humiliated.
+- The person mocking has spent 50 seconds.
+- The people listening have spent their attention.
+- Nobody necessarily becomes better.
+
+The arithmetic is simple:
+
+`Time wasted = Time spent without meaningful benefit`
+
+However, we must be precise. Not every conversation about another person is useless. Discussing someone's harmful actions, seeking advice, or expressing concern can be valuable.
+
+The real question is whether the conversation has a constructive purpose.
+
+**Statement A:** "Look at how stupid that person is. What an idiot."
+
+**Statement B:** "That decision was harmful. What can we learn from it, and how can we avoid repeating it?"
+
+Both discuss another person's behaviour. But one primarily attacks a person, while the other examines an action and extracts a lesson.
+
+That distinction matters.
+
+The objective should not be to eliminate judgement entirely. It should be to make our judgement useful, fair and proportionate.
+
+## Page 3 of 15 — Why Do We Enjoy Criticising?
+
+Why do people criticise others even when it provides little practical benefit? There is no single explanation.
+
+Human behaviour is influenced by several psychological and social mechanisms.
+
+**1. Social bonding**
+
+People sometimes gossip because sharing information creates a feeling of belonging. A group can feel closer when its members share opinions about someone outside the group.
+
+**2. Social comparison**
+
+We compare ourselves with others to evaluate our abilities, appearance, intelligence and position. Sometimes, making another person appear inferior temporarily makes us feel superior.
+
+**3. Entertainment**
+
+Other people's mistakes, embarrassing moments and unusual behaviour can become sources of entertainment.
+
+**4. Emotional release**
+
+Criticism can provide an outlet for frustration, jealousy, anger or disappointment.
+
+**5. Habit**
+
+Some people criticise automatically. They do not consciously decide whether a comment is necessary. It simply becomes part of their conversational behaviour.
+
+Understanding these mechanisms does not mean that every instance of criticism is harmful. It means we should examine the reason behind our own behaviour before repeating it.
+
+## Page 4 of 15 — The Illusion of Superiority
+
+Imagine two students.
+
+Student A scores 95 marks. Student B scores 42 marks.
+
+A group starts laughing at Student B. They call him unintelligent. They discuss his mistakes and compare his performance with Student A.
+
+But there is something they do not know.
+
+Student B might have experienced circumstances that affected his preparation. Perhaps he struggled with a particular subject. Perhaps he simply did not prepare adequately.
+
+We cannot know without understanding the situation.
+
+And even if Student B performed poorly because he made mistakes, mocking him does not automatically improve Student A.
+
+**Someone else's weakness is not proof of your strength.**
+
+A person who needs someone else to look inferior in order to feel intelligent may be confusing superiority with competence.
+
+True competence can be demonstrated through your own actions. You do not need to humiliate another person to establish your abilities.
+
+## Page 5 of 15 — The Person You Do Not Understand
+
+Every person you encounter has an internal world that you cannot directly observe.
+
+You see their face, hear their words and observe their behaviour. But you do not automatically know:
+
+- What happened to them yesterday.
+- What they are worried about.
+- What they are trying to accomplish.
+- What they are afraid of.
+- What they understand that you do not.
+- What they are silently struggling with.
+
+This creates an important limitation.
+
+**We often judge complete human beings using incomplete information.**
+
+Suppose someone does not greet you. You might immediately think: "They are arrogant."
+
+But other explanations are possible. Perhaps they did not notice you. Perhaps they were distracted. Perhaps they were having a difficult day.
+
+The first explanation that enters your mind is not necessarily the correct one.
+
+Before making a conclusion about another person's character, ask yourself whether you actually have enough information.
+
+## Page 6 of 15 — Criticise Actions, Not Human Worth
+
+Does this mean we should never criticise anyone? Absolutely not.
+
+Criticism is sometimes necessary. A person may behave dishonestly, hurt someone, spread misinformation or make a dangerous decision. Ignoring harmful behaviour is not wisdom.
+
+But there is a difference between evaluating behaviour and degrading someone's entire identity.
+
+- "That was a dishonest action."
+- "You are a worthless person."
+
+The first statement evaluates conduct. The second attempts to define an entire human being through one judgement.
+
+A useful criticism should ideally contain three things:
+
+1. **Observation:** What exactly happened?
+2. **Evaluation:** Why was it harmful, incorrect or unreasonable?
+3. **Improvement:** What could be done differently?
+
+This approach turns criticism into a tool for understanding rather than an instrument of humiliation.
+
+It also applies to ourselves. We should be able to identify our own mistakes without concluding that we are incapable of improvement.
+
+## Page 7 of 15 — The 50-Second Principle
+
+Let us introduce a principle for this book.
+
+> **The 50-Second Principle:** Every unnecessary moment spent humiliating another person is an opportunity to redirect your attention towards something more meaningful.
+
+Imagine that you are about to make fun of somebody. Before speaking, pause.
+
+- Why am I saying this?
+- Is this necessary?
+- Could this hurt someone?
+- Will this produce anything constructive?
+- Is there a better use of my attention?
+
+You might discover that silence is the more intelligent decision.
+
+But silence is not always the answer. If somebody is being mistreated, speaking up may be more valuable than remaining silent.
+
+The principle is not about suppressing every thought. It is about choosing which thoughts deserve your time and which words deserve to be spoken.
+
+The 50 seconds are illustrative, not a scientifically established threshold.
+
+## Page 8 of 15 — The Cost Beyond Time
+
+Time is not the only resource consumed by unnecessary criticism.
+
+**Attention:** Your mind remains occupied with somebody else's behaviour.
+
+**Emotional energy:** Anger, jealousy and resentment can continue long after a conversation ends.
+
+**Relationships:** Repeated gossip can destroy trust. People may begin wondering what you say about them when they are absent.
+
+**Reputation:** Someone who constantly humiliates others may eventually become difficult to trust.
+
+**Learning opportunities:** Instead of examining the reasons behind a situation, you may settle for a simplistic judgement.
+
+The most interesting cost is the opportunity cost. Every minute spent on one activity cannot simultaneously be spent on another.
+
+You could have used those fifty seconds to learn a new word, solve a small mathematical problem, help someone, reflect on an important decision, rest your mind or simply enjoy the present moment.
+
+Not every second must be productive. Rest, humour and entertainment are valuable too.
+
+The objective is to stop spending our limited attention on things that we ourselves do not consider worthwhile.
+
+## Page 9 of 15 — The Mirror Test
+
+Before judging another person, imagine that the same situation happened to you.
+
+You make a mistake. Someone laughs. Another person repeats the story. A group begins discussing your behaviour.
+
+Would you appreciate it?
+
+Probably not.
+
+But there is a deeper question: would you want people to understand your circumstances before deciding what kind of person you are?
+
+Most people would.
+
+This does not mean everyone must agree with you or excuse your mistakes. It means you should apply comparable standards of fairness to other people.
+
+**The Mirror Test:**
+
+1. Identify the behaviour you are criticising.
+2. Imagine yourself in the same circumstances.
+3. Consider what information you might be missing.
+4. Decide whether your judgement is fair.
+5. Choose a constructive response.
+
+This is a practical exercise in perspective-taking. It will become particularly important when we introduce Hypoliskic Thinking later in this book.
+
+## Page 10 of 15 — The Difference Between Observation and Obsession
+
+Observation is useful. Obsession can be wasteful.
+
+Consider a person who notices that their colleague frequently arrives late.
+
+An observation might be: "My colleague has arrived late several times."
+
+A constructive investigation might be: "Is there a recurring problem affecting their work?"
+
+An unnecessary obsession might be: "Why are they like this? What is wrong with them? Let me discuss it with everyone."
+
+The difference lies in purpose and proportionality.
+
+Observation collects information. Reasoning interprets information. Constructive action uses information.
+
+Unproductive criticism repeatedly circles around information without moving towards understanding or action.
+
+A thoughtful person should be able to recognise when additional discussion is no longer adding value.
+
+## Page 11 of 15 — When Speaking About Others Is Necessary
+
+We must avoid turning this chapter into an unrealistic rule.
+
+There are situations where discussing another person is important:
+
+- Reporting harassment or abuse.
+- Warning someone about a genuine danger.
+- Seeking advice about a difficult relationship.
+- Discussing someone's professional misconduct.
+- Sharing information necessary to protect another person.
+
+These are not automatically examples of pointless gossip.
+
+Intent, evidence, necessity and consequences matter.
+
+However, even legitimate criticism should be handled carefully. Do not exaggerate. Do not invent information. Do not spread private details unnecessarily. Do not turn an allegation into an established fact without evidence.
+
+The aim is to address the problem, not manufacture entertainment from someone's suffering.
+
+## Page 12 of 15 — A Different Way to Use Your Mind
+
+Imagine two people witnessing the same mistake.
+
+Person A thinks: "What an idiot! How could someone do that?"
+
+Person B thinks: "That was a mistake. Why did it happen? What caused it? Could I make the same mistake? What can I learn?"
+
+Both have noticed the same event. But their mental processes are different.
+
+Person A has primarily evaluated the person. Person B has examined the situation.
+
+This is a fundamental shift:
+
+**Move from judging people to understanding situations.**
+
+It does not mean abandoning moral judgement. It means adding curiosity, evidence and reflection to it.
+
+When you encounter behaviour you dislike, try to identify the underlying causes.
+
+Sometimes you will discover a misunderstanding. Sometimes you will discover a genuine problem. Sometimes you will learn something about yourself.
+
+And sometimes, after examining everything, you will simply decide that the matter does not deserve your attention.
+
+That decision itself can be valuable.
+
+## Page 13 of 15 — The Story: The Unnecessary Conversation
+
+*The following fictional story illustrates the ideas in this chapter.*
+
+There were three students in a school: Aarav, Kabir and Dev.
+
+They were classmates, but their personalities were different.
+
+Aarav was curious. He enjoyed understanding things.
+
+Kabir was humorous and frequently made jokes about other people.
+
+Dev usually followed the group.
+
+One afternoon, a new student entered their classroom. His name was Rohan. He wore an old shirt, carried a damaged schoolbag and rarely spoke.
+
+Kabir noticed him immediately.
+
+"Look at his bag," Kabir whispered.
+
+Aarav looked at Rohan.
+
+Kabir continued. "Maybe he found it in a garbage bin."
+
+Dev laughed.
+
+Aarav smiled slightly but said nothing.
+
+The three students spent their break discussing Rohan. They discussed his clothes, his silence and his appearance. They invented explanations for why he behaved differently.
+
+None of them had spoken to him.
+
+Eventually, the bell rang. The conversation ended.
+
+But the next day, something unexpected happened.
+
+Rohan was absent.
+
+The teacher entered the classroom and explained that Rohan had been dealing with a difficult family situation. He had recently moved to the city and was struggling to adjust.
+
+The teacher did not disclose private details.
+
+Aarav remembered the conversation from the previous day.
+
+He realised something uncomfortable.
+
+They had spent an entire break discussing a person whose circumstances they did not understand.
+
+They had treated their assumptions as facts.
+
+And they had gained almost nothing from it.
+
+## Page 14 of 15 — The Story: A Different Decision
+
+A few days later, Rohan returned. He was sitting alone during lunch.
+
+Kabir noticed him.
+
+"Look, our silent champion is back," he said.
+
+Dev started laughing.
+
+But Aarav did something different.
+
+He looked at Kabir and asked:
+
+"What exactly are we gaining by making fun of him?"
+
+Kabir replied: "It's just a joke."
+
+Aarav asked: "Would you enjoy it if everyone discussed your appearance and your circumstances without knowing anything about you?"
+
+Kabir became quiet.
+
+Aarav continued:
+
+"We don't even know him. Why are we pretending that we understand his entire life?"
+
+Dev stopped laughing.
+
+There was a short silence.
+
+Aarav walked towards Rohan.
+
+"Hey, can we sit here?"
+
+Rohan nodded.
+
+They started talking.
+
+Initially, the conversation was ordinary. They discussed school, mathematics and a football match.
+
+Eventually, Rohan became more comfortable.
+
+Aarav discovered that Rohan was interested in astronomy. He knew several things about planets and stars.
+
+The person they had dismissed as uninteresting turned out to have a fascinating mind.
+
+Kabir noticed the conversation from a distance.
+
+Later, he approached Rohan.
+
+"Hey, sorry if I made you uncomfortable earlier."
+
+Rohan looked at him.
+
+"It's okay."
+
+Kabir sat down.
+
+For the first time, he tried to understand someone instead of making that person the subject of a joke.
+
+## Page 15 of 15 — The Story: What Was Actually Lost?
+
+Several weeks passed.
+
+The three students became friends with Rohan.
+
+One afternoon, Kabir asked Aarav:
+
+"Do you remember when we spent the entire break making jokes about him?"
+
+Aarav nodded.
+
+Kabir continued:
+
+"We wasted so much time."
+
+Aarav smiled.
+
+"Maybe the worst part wasn't even the time. It was that we thought we understood someone without knowing anything about him."
+
+Dev added:
+
+"And we nearly missed knowing an interesting person."
+
+Kabir looked at Rohan, who was explaining something about black holes to another student.
+
+He finally understood something.
+
+A person is not merely what you observe from a distance. There is an entire world behind every individual.
+
+You may never know all of it. But that is precisely why you should be careful before judging.
+
+The three friends returned to their conversation.
+
+This time, they were discussing something they could learn.
+
+And the break ended without anyone becoming the subject of unnecessary humiliation.
+
+---
+
+## Final Reflection
+
+The central argument of this chapter is not that criticism is always wrong.
+
+It is that unnecessary criticism can consume our attention, damage relationships and prevent us from understanding other people.
+
+Remember these principles:
+
+1. Someone else's weakness does not establish your superiority.
+2. Criticise harmful actions without unnecessarily degrading human beings.
+3. Do not confuse assumptions with facts.
+4. Understand before judging.
+5. Discuss problems when doing so serves a constructive purpose.
+6. Your attention is valuable. Choose where to spend it.
+
+### Questions for the reader
+
+- How frequently do you discuss people who are not present?
+- Have you ever judged someone without understanding their circumstances?
+- Have you ever laughed at someone simply because other people were laughing?
+- How much of your attention goes towards things that do not improve your understanding or your life?
+- Can you distinguish useful criticism from pointless humiliation?
+
+> "You cannot improve your own life by unnecessarily degrading someone else's."
+
+*INK OF THE MIND · CHAPTER 01*
