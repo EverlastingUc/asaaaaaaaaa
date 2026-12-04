@@ -10,14 +10,14 @@
 |---|---|---|
 | 01 | [The Time We Waste Criticising Others](chapters/01-the-time-we-waste-criticising-others.md) | Written |
 | 02 | [Why Do We Waste Time?](chapters/02-why-do-we-waste-time.md) | Written |
-| 03 | Who Are We? | Planned |
-| 04 | Hypoliskic Thinking | Planned |
-| 05 | Hypoliskic Thinking 1 | Planned |
-| 06 | Metacognition | Planned |
-| 07 | How We Think | Planned |
-| 08 | Hypoliskic Thinking 2 | Planned |
-| 09 | Hypoliskic Thinking 3 | Planned |
-| 10 | Mastery of Hypoliskic Thinking | Planned |
+| 03 | [Who Are We?](chapters/03-who-are-we.md) | Written |
+| 04 | [Hypoliskic Thinking](chapters/04-hypoliskic-thinking.md) | Written |
+| 05 | [Hypoliskic Thinking 1](chapters/05-hypoliskic-thinking-1.md) | Written |
+| 06 | [Metacognition](chapters/06-metacognition.md) | Written |
+| 07 | [How We Think](chapters/07-how-we-think.md) | Written |
+| 08 | [Hypoliskic Thinking 2](chapters/08-hypoliskic-thinking-2.md) | Written |
+| 09 | [Hypoliskic Thinking 3](chapters/09-hypoliskic-thinking-3.md) | Written |
+| 10 | [Mastery of Hypoliskic Thinking](chapters/10-mastery-of-hypoliskic-thinking.md) | Written |
 
 ## Core idea
 
@@ -52,4 +52,4 @@ Each chapter is planned as **15 pages total**, including its story. The story is
 
 ## Status
 
-The manuscript is in progress. Chapters are added as they are written and reviewed.
+All ten chapter files are now present in the repository. The manuscript remains open to editing, fact-checking and expansion.
