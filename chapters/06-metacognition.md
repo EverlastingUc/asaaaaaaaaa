@@ -2,6 +2,8 @@
 
 *Thinking about thinking: noticing, evaluating and regulating your own mental processes.*
 
+DESCRIPTION
+
 You can read a paragraph and then ask: 'Did I understand it, or did the words merely look familiar?' That question is an example of metacognition: cognition about cognition. It involves awareness of mental processes and the ability to monitor or regulate them. Metacognition is studied in psychology and education. It is not the same as knowing everything about your mind. It is a set of imperfect but useful skills for noticing how you learn, reason, remember and make decisions.
 
 Metacognitive knowledge includes what you know about yourself as a learner, the task and the strategies available. Metacognitive monitoring is the ongoing judgement of how well a process is working. For example, you may know that you understand geometry better after drawing a diagram. While solving a problem, you notice that your current method is failing. That monitoring can prompt you to change strategy instead of repeating the same unsuccessful step.
@@ -22,6 +24,8 @@ The two ideas are related but distinct in this book. Metacognition is the establ
 
 A practical cycle is: plan, act, monitor, evaluate and adjust. Before learning, set a goal. During learning, check comprehension. After learning, test recall and application. Then revise the next plan. This cycle is not a magical shortcut; it is a disciplined way to use feedback. The aim is to become less dependent on the feeling that you understand and more capable of demonstrating what you understand.
 
+STORY
+
 Leena was certain she understood a chapter in physics. She had highlighted every important sentence and read the chapter twice. When her teacher announced a short test, Leena felt relaxed. She expected a high score. But the questions were not copied from the textbook. They required her to explain concepts and apply equations to unfamiliar situations. Leena struggled. Her confidence had been real, but it had not accurately measured her understanding.
 
 That evening, Leena tried a new method. She closed the textbook and wrote everything she could remember. The page was nearly empty. She felt disappointed, then curious. She reopened the chapter and identified the exact sections she could not explain. Instead of highlighting more sentences, she solved practice questions and explained each step aloud as if teaching a younger student.
@@ -32,7 +36,15 @@ After the next test, Leena checked not only the marks but also the pattern of er
 
 Months later, a friend asked Leena how she studied. She said, 'I try not to ask only whether I studied. I ask whether I can explain it, use it and notice where I am confused.' She had not eliminated mistakes. She had learned to use them as feedback. Her mind was still imperfect, but she had developed a way to observe and regulate its work.
 
-## Vocabulary
+Leena began using the same method in subjects beyond physics. Before studying, she wrote down what she wanted to understand. During practice, she marked the exact point where confusion appeared. Afterwards, she compared her confidence with her actual performance. When a method failed, she changed the method instead of repeating it without examination.
+
+Her marks improved gradually, but the greater change was in how she interpreted difficulty. A mistake no longer served as a verdict on her ability. It became evidence about a particular concept, strategy or habit. Leena had learned to ask not only, 'Did I succeed?' but also, 'What does this result tell me about the way I approached the task?'
+
+MORAL
+
+**Moral:** Understanding improves when we examine how we learn, test what we believe we know and revise our methods in response to evidence. The ability to observe one's own thinking turns mistakes into information for improvement.
+
+VOCABULARY
 
 - **Metacognition** — <mark>awareness and understanding of one's own thought processes</mark>
 - **Monitoring** — <mark>the observation of an ongoing process to assess its condition</mark>
