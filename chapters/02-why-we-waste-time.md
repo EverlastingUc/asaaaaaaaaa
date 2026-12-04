@@ -2,6 +2,8 @@
 
 *Understanding procrastination, distraction, instant gratification, habits and the psychological mechanisms that influence our decisions.*
 
+DESCRIPTION
+
 Every human being receives something that cannot be recovered.
 
 Time.
@@ -360,6 +362,8 @@ Guilt without a practical response can become another form of wasted attention.
 
 The objective is to improve your decisions, not punish yourself for being human.
 
+STORY
+
 There was once a student named Arin.
 
 Arin had a dream.
@@ -532,7 +536,11 @@ And tomorrow, when it arrived, he would treat it as today.
 
 ---
 
-## Vocabulary
+MORAL
+
+**Moral:** Time is not managed by intention alone; it is shaped by repeated decisions. Meaningful change begins when we identify why we delay, make the next action manageable and stop treating the future as a place where discipline will somehow appear.
+
+VOCABULARY
 
 - **Procrastination** — <mark>the act of delaying a necessary or intended task</mark>
 - **Instant gratification** — <mark>the preference for an immediate reward over a later benefit</mark>
