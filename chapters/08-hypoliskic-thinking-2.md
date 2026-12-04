@@ -2,7 +2,7 @@
 
 *Perspective simulation: imagining another person's needs without pretending to read their mind.*
 
-DESCRIPTION
+**DESCRIPTION**
 
 Hypoliskic 2 is the second stage of the proposed framework: perspective simulation. When someone experiences a problem, we try to imagine the situation from their position. If A is injured, B asks what B might want if B were A. This can interrupt self-centred assumptions and encourage care. But imagination is only a starting point. Another person has their own preferences, history and needs, so the imagined answer must be checked through listening.
 
@@ -24,7 +24,7 @@ It can be hardest to imagine the perspective of someone who has hurt us. Start w
 
 A reliable sequence is: notice the situation, imagine possible needs, ask respectfully, listen to the answer and adjust your response. The other person's words and actions provide evidence that can correct your initial model. This is the core discipline of Hypoliskic 2: use imagination to become curious, not to become certain. The aim is considerate action grounded in the person's actual circumstances.
 
-STORY
+**STORY**
 
 During a science exhibition, Anaya accidentally broke a model built by her teammate, Farah. Farah stared at the broken pieces and said nothing. Anaya immediately imagined how she would feel: angry, disappointed and desperate to rebuild it. She began apologising repeatedly and offered to buy new materials. Farah remained silent. Anaya thought the silence meant that Farah hated her.
 
@@ -40,11 +40,11 @@ The teacher asked the two students to describe what they had learned from the in
 
 Before leaving the exhibition hall, they checked the repaired model together. It was not flawless, but it represented the work of both students. Anaya understood that perspective-taking had not required her to know Farah's feelings in advance. It had required her to remain open long enough to hear them.
 
-MORAL
+**MORAL**
 
 **Moral:** Imagination can help us approach another person's experience, but it cannot replace that person's own voice. Genuine understanding begins with curiosity and becomes meaningful through listening, respect and appropriate action.
 
-VOCABULARY
+**VOCABULARY**
 
 - **Empathy** — <mark>the effort to understand another person's feelings or perspective</mark>
 - **Projection** — <mark>the attribution of one's own feelings or preferences to another person</mark>
