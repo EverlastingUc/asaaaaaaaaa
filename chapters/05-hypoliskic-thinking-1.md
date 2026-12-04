@@ -2,7 +2,7 @@
 
 *Pre-action anticipation: thinking before speaking, choosing or acting.*
 
-DESCRIPTION
+**DESCRIPTION**
 
 Many consequences begin with a small moment in which a person could have paused. A cruel joke, an impulsive message, an unsafe shortcut or a careless promise may take seconds to perform and much longer to repair. Hypoliskic 1 names the first stage of the proposed framework: pre-action anticipation. Before an action, briefly consider what it may cause. The goal is not to predict every outcome. It is to notice important consequences that an automatic reaction might ignore.
 
@@ -24,7 +24,7 @@ A pause is useful only if it can guide action. After considering consequences, c
 
 Practise Hypoliskic 1 in ordinary moments: before interrupting, posting, teasing, sharing a rumour, spending impulsively or abandoning a task. At the end of the day, review one decision. What did you anticipate correctly? What did you miss? What would you do differently? Do not judge yourself by whether every prediction came true. Judge the quality of the reasoning available at the time and whether you updated when reality differed.
 
-STORY
+**STORY**
 
 During lunch, Sameer noticed that his classmate Ishan had answered a simple question incorrectly. A few friends began laughing. Sameer prepared a sharp joke that would probably make everyone laugh louder. He knew the line would be easy to deliver. For a moment, he imagined the room turning towards him, rewarding him with attention. Then he paused and considered another possibility: Ishan might feel humiliated and stop asking questions in class.
 
@@ -40,11 +40,11 @@ At the end of the week, Ishan answered another question incorrectly. This time, 
 
 Sameer later realised that the most important part of his decision had happened before he spoke. He had noticed an impulse, considered its likely effect and chosen a different response. He began practising the same pause before sending messages and making promises. It did not prevent every mistake, but it gave him a chance to choose rather than merely react.
 
-MORAL
+**MORAL**
 
 **Moral:** A brief pause can prevent an impulsive action from becoming a lasting consequence. We cannot control every outcome, but we can take responsibility for the choices that lead towards them.
 
-VOCABULARY
+**VOCABULARY**
 
 - **Impulsivity** — <mark>the tendency to act without adequate consideration of consequences</mark>
 - **Consequence** — <mark>a result that follows from an action or event</mark>
