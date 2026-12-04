@@ -2,6 +2,8 @@
 
 *Perspective simulation: imagining another person's needs without pretending to read their mind.*
 
+DESCRIPTION
+
 Hypoliskic 2 is the second stage of the proposed framework: perspective simulation. When someone experiences a problem, we try to imagine the situation from their position. If A is injured, B asks what B might want if B were A. This can interrupt self-centred assumptions and encourage care. But imagination is only a starting point. Another person has their own preferences, history and needs, so the imagined answer must be checked through listening.
 
 Empathy attempts to understand another person's experience. Projection assumes that the other person must feel or want what we would feel or want. If you prefer advice when upset, you may assume your friend wants advice too. They may actually want quiet company. Perspective simulation is useful when it generates questions and possibilities; it becomes unreliable when it is treated as certainty.
@@ -22,6 +24,8 @@ It can be hardest to imagine the perspective of someone who has hurt us. Start w
 
 A reliable sequence is: notice the situation, imagine possible needs, ask respectfully, listen to the answer and adjust your response. The other person's words and actions provide evidence that can correct your initial model. This is the core discipline of Hypoliskic 2: use imagination to become curious, not to become certain. The aim is considerate action grounded in the person's actual circumstances.
 
+STORY
+
 During a science exhibition, Anaya accidentally broke a model built by her teammate, Farah. Farah stared at the broken pieces and said nothing. Anaya immediately imagined how she would feel: angry, disappointed and desperate to rebuild it. She began apologising repeatedly and offered to buy new materials. Farah remained silent. Anaya thought the silence meant that Farah hated her.
 
 Anaya wanted to fix everything quickly because that was what she would want in Farah's position. But Farah was not Anaya. Farah was worried that the model contained a small component made by her younger brother, who had helped her after school. The component could not simply be purchased again. Anaya did not know this. Her imagination had produced one plausible explanation, but it had missed the detail that mattered most.
@@ -32,7 +36,15 @@ They found the component under a table. It was cracked but partly repairable. An
 
 Later, Anaya wrote in her notebook: 'Imagine their position, but do not replace their voice with my imagination.' She understood that Hypoliskic 2 was not a trick for knowing people's minds. It was a method for becoming less careless about their experiences. The final step was always to listen, respect boundaries and respond to the person in front of her.
 
-## Vocabulary
+The teacher asked the two students to describe what they had learned from the incident. Farah said that she had been relieved when Anaya stopped guessing and asked what mattered to her. Anaya said that she had discovered how easily an attempt to help could become an attempt to impose one's own solution. They agreed to discuss problems directly rather than allowing silence and assumptions to shape their relationship.
+
+Before leaving the exhibition hall, they checked the repaired model together. It was not flawless, but it represented the work of both students. Anaya understood that perspective-taking had not required her to know Farah's feelings in advance. It had required her to remain open long enough to hear them.
+
+MORAL
+
+**Moral:** Imagination can help us approach another person's experience, but it cannot replace that person's own voice. Genuine understanding begins with curiosity and becomes meaningful through listening, respect and appropriate action.
+
+VOCABULARY
 
 - **Empathy** — <mark>the effort to understand another person's feelings or perspective</mark>
 - **Projection** — <mark>the attribution of one's own feelings or preferences to another person</mark>
