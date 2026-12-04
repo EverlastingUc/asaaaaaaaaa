@@ -564,7 +564,7 @@ And tomorrow, when it arrived, he would treat it as today.
 
 ---
 
-## Selected Vocabulary
+## Vocabulary
 
 - **Procrastination** — <mark>the act of delaying a necessary or intended task</mark>
 - **Instant gratification** — <mark>the preference for an immediate reward over a later benefit</mark>
@@ -574,35 +574,3 @@ And tomorrow, when it arrived, he would treat it as today.
 - **Habit** — <mark>a behaviour repeated regularly, often with little conscious effort</mark>
 - **Delayed reward** — <mark>a benefit received after waiting or sustained effort</mark>
 - **Cognitive load** — <mark>the amount of mental effort required by a task</mark>
-## Concluding Reflection
-
-Time wastage is not one behaviour with one explanation.
-
-It can emerge from:
-
-- Present bias and the attraction of immediate rewards.
-- Procrastination and emotional avoidance.
-- Digital distractions.
-- Automatic habits.
-- Fear of failure and perfectionism.
-- Rumination and repetitive thinking.
-- Uncontrolled comparison.
-- Unclear intentions and poor planning.
-
-Understanding these mechanisms helps us replace self-criticism with self-awareness.
-
-The objective is not to become a machine that works continuously.
-
-It is to become a human being who understands why they choose what they choose.
-
-### Questions for Reflection
-
-1. What activity consumes most of your time without providing lasting value?
-2. Do you procrastinate because you are bored, afraid, confused or uncomfortable?
-3. How often do you promise yourself that you will start tomorrow?
-4. Can you distinguish deliberate rest from avoidance?
-5. What is one small action you can take today instead of postponing it?
-
-> "Tomorrow is not where your life begins. Your life is already happening today."
-
-*INK OF THE MIND · CHAPTER 02*
