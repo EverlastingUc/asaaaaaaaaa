@@ -44,8 +44,6 @@ Use this sequence: identify the whole, divide it into parts, name each part, con
 
 ## A Narrative: Hypoliskic Thinking 3
 
-*An illustrative fictional story that explores the chapter's central ideas.*
-
 ### The Impossible Chapter
 
 Dev had to prepare a presentation about the human brain. He opened a large textbook and saw pages filled with unfamiliar terms. He tried to memorise the paragraphs exactly. After an hour, he could remember only a few sentences. He decided that the subject was too difficult. His sister asked him to explain what the chapter was about. Dev could not give a clear answer. He had looked at the information, but he had not organised it.
@@ -66,7 +64,7 @@ Once he understood the basic structure, Dev asked what might happen if communica
 
 During the presentation, the teacher asked Dev to explain a concept using a new example. He was able to do so because he understood the relationships rather than merely memorising sentences. He later told his sister that breaking the chapter apart had made it easier to rebuild. She reminded him that the parts mattered because of how they connected. Dev added that sentence to his map: 'Separate to understand; reconnect to explain.'
 
-## Selected Vocabulary
+## Vocabulary
 
 - **Decomposition** — <mark>the division of a complex whole into meaningful parts</mark>
 - **Retrieval practice** — <mark>the act of recalling information from memory without looking at the source</mark>
@@ -76,17 +74,3 @@ During the presentation, the teacher asked Dev to explain a concept using a new 
 - **Hypothesis** — <mark>a proposed explanation that can be tested</mark>
 - **Cognitive overload** — <mark>a condition in which mental demands exceed available processing capacity</mark>
 - **Diminishing returns** — <mark>the point at which additional effort produces progressively smaller benefits</mark>
-## Concluding Reflection
-
-Hypoliskic 3 combines decomposition, meaningful organisation, retrieval and disciplined exploration. The aim is not endless analysis, but a clear mental structure that can be recalled, tested and revised when new evidence appears.
-
-### Questions for Reflection
-
-- Which idea in this chapter challenged an assumption you previously held?
-- Where could you apply this idea in an ordinary situation?
-- What evidence would make you revise your current understanding?
-- What is one practical action you can take after reading?
-
-> Understanding grows when curiosity is paired with honesty.
-
-*INK OF THE MIND · CHAPTER 09*
