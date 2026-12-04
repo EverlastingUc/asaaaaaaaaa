@@ -2,7 +2,7 @@
 
 *Thinking about thinking: noticing, evaluating and regulating your own mental processes.*
 
-DESCRIPTION
+**DESCRIPTION**
 
 You can read a paragraph and then ask: 'Did I understand it, or did the words merely look familiar?' That question is an example of metacognition: cognition about cognition. It involves awareness of mental processes and the ability to monitor or regulate them. Metacognition is studied in psychology and education. It is not the same as knowing everything about your mind. It is a set of imperfect but useful skills for noticing how you learn, reason, remember and make decisions.
 
@@ -24,7 +24,7 @@ The two ideas are related but distinct in this book. Metacognition is the establ
 
 A practical cycle is: plan, act, monitor, evaluate and adjust. Before learning, set a goal. During learning, check comprehension. After learning, test recall and application. Then revise the next plan. This cycle is not a magical shortcut; it is a disciplined way to use feedback. The aim is to become less dependent on the feeling that you understand and more capable of demonstrating what you understand.
 
-STORY
+**STORY**
 
 Leena was certain she understood a chapter in physics. She had highlighted every important sentence and read the chapter twice. When her teacher announced a short test, Leena felt relaxed. She expected a high score. But the questions were not copied from the textbook. They required her to explain concepts and apply equations to unfamiliar situations. Leena struggled. Her confidence had been real, but it had not accurately measured her understanding.
 
@@ -40,11 +40,11 @@ Leena began using the same method in subjects beyond physics. Before studying, s
 
 Her marks improved gradually, but the greater change was in how she interpreted difficulty. A mistake no longer served as a verdict on her ability. It became evidence about a particular concept, strategy or habit. Leena had learned to ask not only, 'Did I succeed?' but also, 'What does this result tell me about the way I approached the task?'
 
-MORAL
+**MORAL**
 
 **Moral:** Understanding improves when we examine how we learn, test what we believe we know and revise our methods in response to evidence. The ability to observe one's own thinking turns mistakes into information for improvement.
 
-VOCABULARY
+**VOCABULARY**
 
 - **Metacognition** — <mark>awareness and understanding of one's own thought processes</mark>
 - **Monitoring** — <mark>the observation of an ongoing process to assess its condition</mark>
