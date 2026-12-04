@@ -2,7 +2,7 @@
 
 *Understanding procrastination, distraction, instant gratification, habits and the psychological mechanisms that influence our decisions.*
 
-## Page 1 of 15 — The Paradox of Time
+## The Paradox of Time
 
 Every human being receives something that cannot be recovered.
 
@@ -42,7 +42,7 @@ It is also a problem involving attention, motivation, emotion, habits, decision-
 
 To understand it, we must first understand the mind that makes these decisions.
 
-## Page 2 of 15 — The Attraction of Immediate Rewards
+## The Attraction of Immediate Rewards
 
 Imagine that you have two choices.
 
@@ -69,7 +69,7 @@ It does not mean that humans are incapable of discipline. It means that delayed 
 
 **The immediate is often psychologically attractive, even when the future is more important.**
 
-## Page 3 of 15 — The Procrastination Mechanism
+## The Procrastination Mechanism
 
 Procrastination is the voluntary delay of an intended task despite expecting that the delay may create negative consequences.
 
@@ -105,7 +105,7 @@ Instead of simply saying, "Stop being lazy," we can ask:
 
 "What makes this task uncomfortable, and how can I make beginning it easier?"
 
-## Page 4 of 15 — The Infinite Distraction
+## The Infinite Distraction
 
 Human attention is limited.
 
@@ -133,7 +133,7 @@ This is why an important question is:
 
 There is nothing inherently wrong with entertainment. The problem occurs when entertainment becomes automatic and displaces activities that you genuinely value.
 
-## Page 5 of 15 — The Myth of Multitasking
+## The Myth of Multitasking
 
 Many people believe that doing several things simultaneously makes them more productive.
 
@@ -162,7 +162,7 @@ The notification may have taken only a few seconds, but returning to the origina
 
 The solution is not to avoid every interruption. It is to protect periods of focused attention when a task genuinely requires them.
 
-## Page 6 of 15 — The Psychology of Habits
+## The Psychology of Habits
 
 Some activities do not require much conscious decision-making.
 
@@ -194,7 +194,7 @@ An alternative is to reduce the number of unnecessary opportunities for distract
 
 Make the desired action easier. Make the unwanted action less automatic.
 
-## Page 7 of 15 — The Fear of Failure
+## The Fear of Failure
 
 Sometimes, people waste time because they are afraid of what might happen if they actually try.
 
@@ -224,7 +224,7 @@ The solution is to separate starting from succeeding.
 
 You do not need to produce excellent work immediately. You need to begin producing work that can eventually improve.
 
-## Page 8 of 15 — The Illusion of Tomorrow
+## The Illusion of Tomorrow
 
 Tomorrow is one of the most frequently used excuses in human life.
 
@@ -260,7 +260,7 @@ A useful principle is to convert intentions into specific actions.
 
 Do not merely promise yourself a better future. Create a concrete way to begin building it.
 
-## Page 9 of 15 — Emotional Time Wastage
+## Emotional Time Wastage
 
 Not all wasted time involves entertainment.
 
@@ -288,7 +288,7 @@ Approach B does not deny the mistake. It gives the mind a direction.
 
 The objective is not to eliminate emotional thinking. It is to prevent repetitive thoughts from consuming unlimited attention.
 
-## Page 10 of 15 — The Difference Between Rest and Waste
+## The Difference Between Rest and Waste
 
 There is a dangerous misunderstanding about time management.
 
@@ -320,7 +320,7 @@ A meaningful life includes learning, relationships, rest, curiosity and enjoymen
 
 **The goal is not to use every second. The goal is to use time consciously.**
 
-## Page 11 of 15 — The Cost of Comparison
+## The Cost of Comparison
 
 Comparison can also consume enormous amounts of attention.
 
@@ -348,7 +348,7 @@ A more useful question is:
 
 Comparison can provide information, but it should not become the foundation of your identity.
 
-## Page 12 of 15 — Taking Back Control
+## Taking Back Control
 
 Understanding why we waste time is only useful if we can apply that understanding.
 
@@ -384,7 +384,7 @@ Guilt without a practical response can become another form of wasted attention.
 
 The objective is to improve your decisions, not punish yourself for being human.
 
-## Page 13 of 15 — The Story: The Boy Who Had Tomorrow
+## The Story: The Boy Who Had Tomorrow
 
 *An illustrative fictional story about a student who repeatedly postponed the life he wanted to build.*
 
@@ -462,7 +462,7 @@ But potential was not producing results.
 
 And the distance between what he imagined and what he actually did was growing.
 
-## Page 14 of 15 — The Story: The Missing Hours
+## The Story: The Missing Hours
 
 One Sunday, Arin decided to examine his behaviour.
 
@@ -514,7 +514,7 @@ But he had completed something.
 
 For the first time in weeks, he had replaced a promise with an action.
 
-## Page 15 of 15 — The Story: Today Is the Tomorrow
+## The Story: Today Is the Tomorrow
 
 Several months passed.
 
@@ -564,7 +564,17 @@ And tomorrow, when it arrived, he would treat it as today.
 
 ---
 
-## Final Reflection
+## Selected Vocabulary
+
+- **Procrastination** — <mark>the act of delaying a necessary or intended task</mark>
+- **Instant gratification** — <mark>the preference for an immediate reward over a later benefit</mark>
+- **Self-regulation** — <mark>the ability to manage one's thoughts, emotions and behaviour</mark>
+- **Distraction** — <mark>a stimulus that diverts attention from the task at hand</mark>
+- **Incentive** — <mark>something that motivates or encourages an action</mark>
+- **Habit** — <mark>a behaviour repeated regularly, often with little conscious effort</mark>
+- **Delayed reward** — <mark>a benefit received after waiting or sustained effort</mark>
+- **Cognitive load** — <mark>the amount of mental effort required by a task</mark>
+## Concluding Reflection
 
 Time wastage is not one behaviour with one explanation.
 
@@ -585,7 +595,7 @@ The objective is not to become a machine that works continuously.
 
 It is to become a human being who understands why they choose what they choose.
 
-### Questions for the reader
+### Questions for Reflection
 
 1. What activity consumes most of your time without providing lasting value?
 2. Do you procrastinate because you are bored, afraid, confused or uncomfortable?
