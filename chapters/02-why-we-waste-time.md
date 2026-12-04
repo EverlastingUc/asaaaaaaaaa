@@ -386,7 +386,6 @@ The objective is to improve your decisions, not punish yourself for being human.
 
 ## The Story: The Boy Who Had Tomorrow
 
-*An illustrative fictional story about a student who repeatedly postponed the life he wanted to build.*
 
 There was once a student named Arin.
 
