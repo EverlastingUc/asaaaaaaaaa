@@ -44,8 +44,6 @@ For this book, we will treat a human being as an embodied, social, emotional and
 
 ## A Narrative: Who Are We?
 
-*An illustrative fictional story that explores the chapter's central ideas.*
-
 ### The Stranger in the Library
 
 Mira often believed she understood people quickly. At school she could look at a quiet student and decide that he was arrogant, or see someone make a mistake and decide that the person was careless. She considered herself observant. One rainy afternoon, she visited the town library and found an elderly man struggling to use the computer catalogue. He kept selecting the wrong option. Mira almost smiled, assuming he knew nothing about technology. Then she noticed a notebook beside him, filled with carefully drawn diagrams of bridges and machines.
@@ -66,7 +64,7 @@ Before leaving, Mira asked, 'How do you know who someone really is?' Mr. Sen ans
 
 On the way home, Mira remembered classmates she had judged from a distance. She decided to speak to one of them the next day rather than invent a story about him. She also wrote a note to herself: 'I am not only what I did yesterday. I am also what I learn and choose next.' She did not suddenly understand every human being. She understood something more useful: every person, including herself, contains more than can be seen in a glance.
 
-## Selected Vocabulary
+## Vocabulary
 
 - **Embodied** — <mark>existing or operating through the physical body</mark>
 - **Reconstructive** — <mark>formed again from remembered elements rather than retrieved as an exact copy</mark>
@@ -76,17 +74,3 @@ On the way home, Mira remembered classmates she had judged from a distance. She 
 - **Autonomy** — <mark>the capacity to make one's own decisions</mark>
 - **Reflective** — <mark>involving careful thought about experience or action</mark>
 - **Constraint** — <mark>a condition that limits available choices</mark>
-## Concluding Reflection
-
-A human being cannot be reduced to a single action, ability or first impression. We are embodied, social and developing individuals; understanding ourselves and others therefore requires humility, evidence and an openness to change.
-
-### Questions for Reflection
-
-- Which idea in this chapter challenged an assumption you previously held?
-- Where could you apply this idea in an ordinary situation?
-- What evidence would make you revise your current understanding?
-- What is one practical action you can take after reading?
-
-> Understanding grows when curiosity is paired with honesty.
-
-*INK OF THE MIND · CHAPTER 03*
