@@ -2,8 +2,6 @@
 
 *The hidden cost of judging, mocking, gossiping and constantly discussing other people's lives.*
 
-## The Invisible Expense
-
 Imagine that you are sitting with a group of people. Someone walks past wearing unusual clothes. One person notices and laughs. Another adds a comment. A third person starts discussing that person's appearance, behaviour and personality.
 
 Five minutes pass. Then ten. Then perhaps twenty. Eventually, the conversation ends. Everyone returns to their respective lives.
@@ -25,8 +23,6 @@ We spend time discussing people who are not present, judging decisions we do not
 And while we are busy examining somebody else's life, our own lives continue moving.
 
 Time does not wait for a better conversation.
-
-## The Mathematics of Mockery
 
 Let us examine a simple example.
 
@@ -57,8 +53,6 @@ That distinction matters.
 
 The objective should not be to eliminate judgement entirely. It should be to make our judgement useful, fair and proportionate.
 
-## Why Do We Enjoy Criticising?
-
 Why do people criticise others even when it provides little practical benefit? There is no single explanation.
 
 Human behaviour is influenced by several psychological and social mechanisms.
@@ -85,8 +79,6 @@ Some people criticise automatically. They do not consciously decide whether a co
 
 Understanding these mechanisms does not mean that every instance of criticism is harmful. It means we should examine the reason behind our own behaviour before repeating it.
 
-## The Illusion of Superiority
-
 Imagine two students.
 
 Student A scores 95 marks. Student B scores 42 marks.
@@ -106,8 +98,6 @@ And even if Student B performed poorly because he made mistakes, mocking him doe
 A person who needs someone else to look inferior in order to feel intelligent may be confusing superiority with competence.
 
 True competence can be demonstrated through your own actions. You do not need to humiliate another person to establish your abilities.
-
-## The Person You Do Not Understand
 
 Every person you encounter has an internal world that you cannot directly observe.
 
@@ -132,8 +122,6 @@ The first explanation that enters your mind is not necessarily the correct one.
 
 Before making a conclusion about another person's character, ask yourself whether you actually have enough information.
 
-## Criticise Actions, Not Human Worth
-
 Does this mean we should never criticise anyone? Absolutely not.
 
 Criticism is sometimes necessary. A person may behave dishonestly, hurt someone, spread misinformation or make a dangerous decision. Ignoring harmful behaviour is not wisdom.
@@ -155,8 +143,6 @@ This approach turns criticism into a tool for understanding rather than an instr
 
 It also applies to ourselves. We should be able to identify our own mistakes without concluding that we are incapable of improvement.
 
-## The 50-Second Principle
-
 Let us introduce a principle for this book.
 
 > **The 50-Second Principle:** Every unnecessary moment spent humiliating another person is an opportunity to redirect your attention towards something more meaningful.
@@ -177,8 +163,6 @@ The principle is not about suppressing every thought. It is about choosing which
 
 The 50 seconds are illustrative, not a scientifically established threshold.
 
-## The Cost Beyond Time
-
 Time is not the only resource consumed by unnecessary criticism.
 
 **Attention:** Your mind remains occupied with somebody else's behaviour.
@@ -198,8 +182,6 @@ You could have used those fifty seconds to learn a new word, solve a small mathe
 Not every second must be productive. Rest, humour and entertainment are valuable too.
 
 The objective is to stop spending our limited attention on things that we ourselves do not consider worthwhile.
-
-## The Mirror Test
 
 Before judging another person, imagine that the same situation happened to you.
 
@@ -225,8 +207,6 @@ This does not mean everyone must agree with you or excuse your mistakes. It mean
 
 This is a practical exercise in perspective-taking. It will become particularly important when we introduce Hypoliskic Thinking later in this book.
 
-## The Difference Between Observation and Obsession
-
 Observation is useful. Obsession can be wasteful.
 
 Consider a person who notices that their colleague frequently arrives late.
@@ -245,8 +225,6 @@ Unproductive criticism repeatedly circles around information without moving towa
 
 A thoughtful person should be able to recognise when additional discussion is no longer adding value.
 
-## When Speaking About Others Is Necessary
-
 We must avoid turning this chapter into an unrealistic rule.
 
 There are situations where discussing another person is important:
@@ -264,8 +242,6 @@ Intent, evidence, necessity and consequences matter.
 However, even legitimate criticism should be handled carefully. Do not exaggerate. Do not invent information. Do not spread private details unnecessarily. Do not turn an allegation into an established fact without evidence.
 
 The aim is to address the problem, not manufacture entertainment from someone's suffering.
-
-## A Different Way to Use Your Mind
 
 Imagine two people witnessing the same mistake.
 
@@ -290,8 +266,6 @@ Sometimes you will discover a misunderstanding. Sometimes you will discover a ge
 And sometimes, after examining everything, you will simply decide that the matter does not deserve your attention.
 
 That decision itself can be valuable.
-
-## The Story: The Unnecessary Conversation
 
 *The following fictional story illustrates the ideas in this chapter.*
 
@@ -342,8 +316,6 @@ They had spent an entire break discussing a person whose circumstances they did 
 They had treated their assumptions as facts.
 
 And they had gained almost nothing from it.
-
-## The Story: A Different Decision
 
 A few days later, Rohan returned. He was sitting alone during lunch.
 
@@ -402,8 +374,6 @@ Rohan looked at him.
 Kabir sat down.
 
 For the first time, he tried to understand someone instead of making that person the subject of a joke.
-
-## The Story: What Was Actually Lost?
 
 Several weeks passed.
 
