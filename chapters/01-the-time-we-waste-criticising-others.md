@@ -2,7 +2,7 @@
 
 *The hidden cost of judging, mocking, gossiping and constantly discussing other people's lives.*
 
-DESCRIPTION
+**DESCRIPTION**
 
 Imagine that you are sitting with a group of people. Someone walks past wearing unusual clothes. One person notices and laughs. Another adds a comment. A third person starts discussing that person's appearance, behaviour and personality.
 
@@ -271,7 +271,7 @@ That decision itself can be valuable.
 
 *The following fictional story illustrates the ideas in this chapter.*
 
-STORY
+**STORY**
 
 There were three students in a school: Aarav, Kabir and Dev.
 
@@ -417,11 +417,11 @@ And the break ended without anyone becoming the subject of unnecessary humiliati
 
 ---
 
-MORAL
+**MORAL**
 
 **Moral:** Judging another person from incomplete information reveals more about the limits of our knowledge than it does about that person. Criticism is valuable only when it is fair, necessary and directed towards understanding or improvement. Time and attention are limited; they deserve better uses than the humiliation of others.
 
-VOCABULARY
+**VOCABULARY**
 
 - **Opportunity cost** — <mark>the value of the best alternative forgone when a choice is made</mark>
 - **Humiliation** — <mark>the act of making someone feel ashamed or inferior</mark>
