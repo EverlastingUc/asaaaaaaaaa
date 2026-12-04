@@ -44,8 +44,6 @@ Practise Hypoliskic 1 in ordinary moments: before interrupting, posting, teasing
 
 ## A Narrative: Hypoliskic Thinking 1
 
-*An illustrative fictional story that explores the chapter's central ideas.*
-
 ### The Joke
 
 During lunch, Sameer noticed that his classmate Ishan had answered a simple question incorrectly. A few friends began laughing. Sameer prepared a sharp joke that would probably make everyone laugh louder. He knew the line would be easy to deliver. For a moment, he imagined the room turning towards him, rewarding him with attention. Then he paused and considered another possibility: Ishan might feel humiliated and stop asking questions in class.
@@ -66,7 +64,7 @@ Later that week, Sameer received an angry message about a group assignment. This
 
 Sameer did not become perfectly calm. He still made impulsive decisions sometimes. But he began recognising the moment before action as a place where choice was possible. He wrote a sentence on the first page of his notebook: 'I cannot control every outcome, but I can examine the consequences before I contribute to them.' That sentence became his reminder to think before acting.
 
-## Selected Vocabulary
+## Vocabulary
 
 - **Impulsivity** — <mark>the tendency to act without adequate consideration of consequences</mark>
 - **Consequence** — <mark>a result that follows from an action or event</mark>
@@ -76,17 +74,3 @@ Sameer did not become perfectly calm. He still made impulsive decisions sometime
 - **Reactivity** — <mark>the tendency to respond immediately to a stimulus</mark>
 - **Deliberation** — <mark>careful consideration before making a decision</mark>
 - **Judgement** — <mark>the ability to form an assessment or decision</mark>
-## Concluding Reflection
-
-Hypoliskic 1 begins with a deliberate pause before action. Its purpose is not to suppress spontaneity, but to create enough distance from an impulse to consider consequences and choose a response that is proportionate to the situation.
-
-### Questions for Reflection
-
-- Which idea in this chapter challenged an assumption you previously held?
-- Where could you apply this idea in an ordinary situation?
-- What evidence would make you revise your current understanding?
-- What is one practical action you can take after reading?
-
-> Understanding grows when curiosity is paired with honesty.
-
-*INK OF THE MIND · CHAPTER 05*
