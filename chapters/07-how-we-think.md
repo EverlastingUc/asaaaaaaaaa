@@ -2,7 +2,7 @@
 
 *Perception, memory, attention, language, reasoning and the limits of human judgement.*
 
-DESCRIPTION
+**DESCRIPTION**
 
 Thinking can feel immediate, but it involves many interacting processes. We perceive information, direct attention, interpret meaning, retrieve memories, compare possibilities and choose responses. These processes do not always occur in a neat sequence. They influence one another. Understanding how we think requires looking at the systems that contribute to a judgement rather than treating every thought as a finished truth.
 
@@ -24,7 +24,7 @@ Beliefs are influenced by family, friends, institutions, culture and media. Trus
 
 To improve thinking, separate observation from interpretation, ask what evidence supports a claim, consider alternative explanations and update when new information arrives. Use notes and diagrams when memory is overloaded. Seek disconfirming evidence, especially when a belief feels personally important. These practices do not make a person infallible. They make errors easier to detect and correction more likely.
 
-STORY
+**STORY**
 
 One evening, Omar saw a red bicycle outside a shop. A few minutes later, he heard that a bicycle had been stolen nearby. He immediately concluded that the bicycle outside the shop was the stolen one. He told his friend that he had found it. His friend asked how he knew. Omar pointed to the colour and location. But he had not checked the serial number, asked the owner or confirmed the report.
 
@@ -40,11 +40,11 @@ The mechanic arrived while Omar was still speaking with the shopkeeper. Omar apo
 
 Later, Omar heard another rumour at school. This time, he asked where the information had come from and whether anyone had confirmed it. His friends initially found the questions unnecessary, but the conversation soon revealed that the rumour had begun with a misunderstanding. Omar had not become suspicious of everything; he had learned to give important claims the amount of scrutiny they deserved.
 
-MORAL
+**MORAL**
 
 **Moral:** A thought is not automatically a fact merely because it feels convincing. Perception, memory and reasoning all have limitations; sound judgement depends on checking evidence, considering alternatives and remaining willing to correct an error.
 
-VOCABULARY
+**VOCABULARY**
 
 - **Cognition** — <mark>the mental processes involved in acquiring and using knowledge</mark>
 - **Perception** — <mark>the organisation and interpretation of sensory information</mark>
