@@ -2,7 +2,7 @@
 
 *Cognitive decomposition, rapid retrieval and expanding an idea beyond its first form.*
 
-DESCRIPTION
+**DESCRIPTION**
 
 Hypoliskic 3 is the third stage of the proposed framework. It involves separating information into meaningful components, organising those components and retrieving them efficiently. It also includes exploring implications beyond the first obvious answer. This is not a claim that memory can become perfect or that a person can think without limits. It is a practical method for making complex material easier to understand, remember and use.
 
@@ -24,7 +24,7 @@ Suppose you need to learn the causes of a scientific phenomenon. First list the 
 
 Use this sequence: identify the whole, divide it into parts, name each part, connect the relationships, retrieve the structure from memory, test it with a new example and explore one or two relevant alternatives. Record uncertainties rather than hiding them. The purpose is a flexible mental model that can be used, corrected and expanded—not a memorised performance that collapses when the question changes.
 
-STORY
+**STORY**
 
 Dev had to prepare a presentation about the human brain. He opened a large textbook and saw pages filled with unfamiliar terms. He tried to memorise the paragraphs exactly. After an hour, he could remember only a few sentences. He decided that the subject was too difficult. His sister asked him to explain what the chapter was about. Dev could not give a clear answer. He had looked at the information, but he had not organised it.
 
@@ -40,11 +40,11 @@ Dev revised his notes after the presentation. He removed details that he could n
 
 That evening, Dev used the same approach to plan another subject. He divided the syllabus into topics, connected related concepts and tested himself without looking at the notes. The method did not make learning effortless; it made the work more organised. He had discovered that understanding a subject meant being able to reconstruct its logic, not merely recognise its sentences.
 
-MORAL
+**MORAL**
 
 **Moral:** Complex knowledge becomes manageable when its parts are organised and their relationships understood. The purpose of analysis is not to think endlessly, but to build a model that can be recalled, tested and improved.
 
-VOCABULARY
+**VOCABULARY**
 
 - **Decomposition** — <mark>the division of a complex whole into meaningful parts</mark>
 - **Retrieval practice** — <mark>the act of recalling information from memory without looking at the source</mark>
