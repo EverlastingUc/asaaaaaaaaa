@@ -44,8 +44,6 @@ The three stages can be summarised as: pause before action; imagine another pers
 
 ## A Narrative: Mastery of Hypoliskic Thinking
 
-*An illustrative fictional story that explores the chapter's central ideas.*
-
 ### The Sudden Noise
 
 During a school exhibition, the lights went out and a loud crash came from the science hall. Students began shouting. Some ran towards the exit; others rushed towards the sound. Arjun felt his body become still for a moment. His eyes moved across the room. He noticed a fallen display stand, a broken glass panel and a student sitting on the floor. His first thought was to run forward, but he paused long enough to notice the broken glass and possible danger.
@@ -66,7 +64,7 @@ After the area was made safe, the group examined what had happened. They separat
 
 The exhibition was delayed, but the students learned how to make the setup safer. Later, Arjun described the moment when he had gone still. He said it felt as if the world had become clearer for a second. His teacher explained that the important part was not the sensation itself; it was the deliberate attention and responsible action that followed. Arjun wrote the three stages in his notebook: anticipate, understand, decompose. Beneath them he added: 'Observe carefully. Do not mistake a guess for a fact. Choose consciously.'
 
-## Selected Vocabulary
+## Vocabulary
 
 - **Integration** — <mark>the process of combining separate elements into a coherent whole</mark>
 - **Deliberate** — <mark>intentional and carefully considered</mark>
@@ -76,17 +74,3 @@ The exhibition was delayed, but the students learned how to make the setup safer
 - **Ethical** — <mark>concerned with principles of right conduct</mark>
 - **Autonomy** — <mark>a person's capacity to make independent choices</mark>
 - **Calibration** — <mark>the alignment of confidence with the reliability of one's judgement</mark>
-## Concluding Reflection
-
-Mastery is not the absence of error or the ability to predict every outcome. It is the capacity to pause, observe, consider perspectives, organise information and act responsibly—then examine the result and learn from it.
-
-### Questions for Reflection
-
-- Which idea in this chapter challenged an assumption you previously held?
-- Where could you apply this idea in an ordinary situation?
-- What evidence would make you revise your current understanding?
-- What is one practical action you can take after reading?
-
-> Understanding grows when curiosity is paired with honesty.
-
-*INK OF THE MIND · CHAPTER 10*
