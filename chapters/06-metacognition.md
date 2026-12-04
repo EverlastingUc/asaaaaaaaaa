@@ -44,8 +44,6 @@ A practical cycle is: plan, act, monitor, evaluate and adjust. Before learning, 
 
 ## A Narrative: Metacognition
 
-*An illustrative fictional story that explores the chapter's central ideas.*
-
 ### The Confident Student
 
 Leena was certain she understood a chapter in physics. She had highlighted every important sentence and read the chapter twice. When her teacher announced a short test, Leena felt relaxed. She expected a high score. But the questions were not copied from the textbook. They required her to explain concepts and apply equations to unfamiliar situations. Leena struggled. Her confidence had been real, but it had not accurately measured her understanding.
@@ -66,7 +64,7 @@ After the next test, Leena checked not only the marks but also the pattern of er
 
 Months later, a friend asked Leena how she studied. She said, 'I try not to ask only whether I studied. I ask whether I can explain it, use it and notice where I am confused.' She had not eliminated mistakes. She had learned to use them as feedback. Her mind was still imperfect, but she had developed a way to observe and regulate its work.
 
-## Selected Vocabulary
+## Vocabulary
 
 - **Metacognition** — <mark>awareness and understanding of one's own thought processes</mark>
 - **Monitoring** — <mark>the observation of an ongoing process to assess its condition</mark>
@@ -76,17 +74,3 @@ Months later, a friend asked Leena how she studied. She said, 'I try not to ask 
 - **Bias** — <mark>a systematic tendency that can distort judgement</mark>
 - **Reflection** — <mark>careful consideration of one's thoughts, actions or experiences</mark>
 - **Revision** — <mark>the process of changing an idea in response to new evidence</mark>
-## Concluding Reflection
-
-Metacognition allows a thinker to examine the processes by which conclusions are reached. By monitoring understanding, evaluating strategies and revising mistaken assumptions, we become better equipped to learn from both success and error.
-
-### Questions for Reflection
-
-- Which idea in this chapter challenged an assumption you previously held?
-- Where could you apply this idea in an ordinary situation?
-- What evidence would make you revise your current understanding?
-- What is one practical action you can take after reading?
-
-> Understanding grows when curiosity is paired with honesty.
-
-*INK OF THE MIND · CHAPTER 06*
