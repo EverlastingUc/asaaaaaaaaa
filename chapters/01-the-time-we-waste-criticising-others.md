@@ -2,7 +2,7 @@
 
 *The hidden cost of judging, mocking, gossiping and constantly discussing other people's lives.*
 
-## Page 1 of 15 — The Invisible Expense
+## The Invisible Expense
 
 Imagine that you are sitting with a group of people. Someone walks past wearing unusual clothes. One person notices and laughs. Another adds a comment. A third person starts discussing that person's appearance, behaviour and personality.
 
@@ -26,7 +26,7 @@ And while we are busy examining somebody else's life, our own lives continue mov
 
 Time does not wait for a better conversation.
 
-## Page 2 of 15 — The Mathematics of Mockery
+## The Mathematics of Mockery
 
 Let us examine a simple example.
 
@@ -57,7 +57,7 @@ That distinction matters.
 
 The objective should not be to eliminate judgement entirely. It should be to make our judgement useful, fair and proportionate.
 
-## Page 3 of 15 — Why Do We Enjoy Criticising?
+## Why Do We Enjoy Criticising?
 
 Why do people criticise others even when it provides little practical benefit? There is no single explanation.
 
@@ -85,7 +85,7 @@ Some people criticise automatically. They do not consciously decide whether a co
 
 Understanding these mechanisms does not mean that every instance of criticism is harmful. It means we should examine the reason behind our own behaviour before repeating it.
 
-## Page 4 of 15 — The Illusion of Superiority
+## The Illusion of Superiority
 
 Imagine two students.
 
@@ -107,7 +107,7 @@ A person who needs someone else to look inferior in order to feel intelligent ma
 
 True competence can be demonstrated through your own actions. You do not need to humiliate another person to establish your abilities.
 
-## Page 5 of 15 — The Person You Do Not Understand
+## The Person You Do Not Understand
 
 Every person you encounter has an internal world that you cannot directly observe.
 
@@ -132,7 +132,7 @@ The first explanation that enters your mind is not necessarily the correct one.
 
 Before making a conclusion about another person's character, ask yourself whether you actually have enough information.
 
-## Page 6 of 15 — Criticise Actions, Not Human Worth
+## Criticise Actions, Not Human Worth
 
 Does this mean we should never criticise anyone? Absolutely not.
 
@@ -155,7 +155,7 @@ This approach turns criticism into a tool for understanding rather than an instr
 
 It also applies to ourselves. We should be able to identify our own mistakes without concluding that we are incapable of improvement.
 
-## Page 7 of 15 — The 50-Second Principle
+## The 50-Second Principle
 
 Let us introduce a principle for this book.
 
@@ -177,7 +177,7 @@ The principle is not about suppressing every thought. It is about choosing which
 
 The 50 seconds are illustrative, not a scientifically established threshold.
 
-## Page 8 of 15 — The Cost Beyond Time
+## The Cost Beyond Time
 
 Time is not the only resource consumed by unnecessary criticism.
 
@@ -199,7 +199,7 @@ Not every second must be productive. Rest, humour and entertainment are valuable
 
 The objective is to stop spending our limited attention on things that we ourselves do not consider worthwhile.
 
-## Page 9 of 15 — The Mirror Test
+## The Mirror Test
 
 Before judging another person, imagine that the same situation happened to you.
 
@@ -225,7 +225,7 @@ This does not mean everyone must agree with you or excuse your mistakes. It mean
 
 This is a practical exercise in perspective-taking. It will become particularly important when we introduce Hypoliskic Thinking later in this book.
 
-## Page 10 of 15 — The Difference Between Observation and Obsession
+## The Difference Between Observation and Obsession
 
 Observation is useful. Obsession can be wasteful.
 
@@ -245,7 +245,7 @@ Unproductive criticism repeatedly circles around information without moving towa
 
 A thoughtful person should be able to recognise when additional discussion is no longer adding value.
 
-## Page 11 of 15 — When Speaking About Others Is Necessary
+## When Speaking About Others Is Necessary
 
 We must avoid turning this chapter into an unrealistic rule.
 
@@ -265,7 +265,7 @@ However, even legitimate criticism should be handled carefully. Do not exaggerat
 
 The aim is to address the problem, not manufacture entertainment from someone's suffering.
 
-## Page 12 of 15 — A Different Way to Use Your Mind
+## A Different Way to Use Your Mind
 
 Imagine two people witnessing the same mistake.
 
@@ -291,7 +291,7 @@ And sometimes, after examining everything, you will simply decide that the matte
 
 That decision itself can be valuable.
 
-## Page 13 of 15 — The Story: The Unnecessary Conversation
+## The Story: The Unnecessary Conversation
 
 *The following fictional story illustrates the ideas in this chapter.*
 
@@ -343,7 +343,7 @@ They had treated their assumptions as facts.
 
 And they had gained almost nothing from it.
 
-## Page 14 of 15 — The Story: A Different Decision
+## The Story: A Different Decision
 
 A few days later, Rohan returned. He was sitting alone during lunch.
 
@@ -403,7 +403,7 @@ Kabir sat down.
 
 For the first time, he tried to understand someone instead of making that person the subject of a joke.
 
-## Page 15 of 15 — The Story: What Was Actually Lost?
+## The Story: What Was Actually Lost?
 
 Several weeks passed.
 
@@ -443,7 +443,17 @@ And the break ended without anyone becoming the subject of unnecessary humiliati
 
 ---
 
-## Final Reflection
+## Selected Vocabulary
+
+- **Opportunity cost** — <mark>the value of the best alternative forgone when a choice is made</mark>
+- **Humiliation** — <mark>the act of making someone feel ashamed or inferior</mark>
+- **Proportionate** — <mark>appropriate in degree to the situation</mark>
+- **Inference** — <mark>a conclusion drawn from available evidence</mark>
+- **Constructive** — <mark>intended to improve a situation rather than merely condemn it</mark>
+- **Resentment** — <mark>persistent bitterness arising from perceived unfairness</mark>
+- **Proportionality** — <mark>the quality of being appropriately balanced or limited</mark>
+- **Perspective-taking** — <mark>the effort to understand a situation from another person's position</mark>
+## Concluding Reflection
 
 The central argument of this chapter is not that criticism is always wrong.
 
@@ -458,7 +468,7 @@ Remember these principles:
 5. Discuss problems when doing so serves a constructive purpose.
 6. Your attention is valuable. Choose where to spend it.
 
-### Questions for the reader
+### Questions for Reflection
 
 - How frequently do you discuss people who are not present?
 - Have you ever judged someone without understanding their circumstances?
