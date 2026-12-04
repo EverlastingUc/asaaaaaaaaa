@@ -443,7 +443,7 @@ And the break ended without anyone becoming the subject of unnecessary humiliati
 
 ---
 
-## Selected Vocabulary
+## Vocabulary
 
 - **Opportunity cost** — <mark>the value of the best alternative forgone when a choice is made</mark>
 - **Humiliation** — <mark>the act of making someone feel ashamed or inferior</mark>
@@ -453,29 +453,3 @@ And the break ended without anyone becoming the subject of unnecessary humiliati
 - **Resentment** — <mark>persistent bitterness arising from perceived unfairness</mark>
 - **Proportionality** — <mark>the quality of being appropriately balanced or limited</mark>
 - **Perspective-taking** — <mark>the effort to understand a situation from another person's position</mark>
-## Concluding Reflection
-
-The central argument of this chapter is not that criticism is always wrong.
-
-It is that unnecessary criticism can consume our attention, damage relationships and prevent us from understanding other people.
-
-Remember these principles:
-
-1. Someone else's weakness does not establish your superiority.
-2. Criticise harmful actions without unnecessarily degrading human beings.
-3. Do not confuse assumptions with facts.
-4. Understand before judging.
-5. Discuss problems when doing so serves a constructive purpose.
-6. Your attention is valuable. Choose where to spend it.
-
-### Questions for Reflection
-
-- How frequently do you discuss people who are not present?
-- Have you ever judged someone without understanding their circumstances?
-- Have you ever laughed at someone simply because other people were laughing?
-- How much of your attention goes towards things that do not improve your understanding or your life?
-- Can you distinguish useful criticism from pointless humiliation?
-
-> "You cannot improve your own life by unnecessarily degrading someone else's."
-
-*INK OF THE MIND · CHAPTER 01*
