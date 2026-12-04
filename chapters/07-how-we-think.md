@@ -44,8 +44,6 @@ To improve thinking, separate observation from interpretation, ask what evidence
 
 ## A Narrative: How We Think
 
-*An illustrative fictional story that explores the chapter's central ideas.*
-
 ### The Red Bicycle
 
 One evening, Omar saw a red bicycle outside a shop. A few minutes later, he heard that a bicycle had been stolen nearby. He immediately concluded that the bicycle outside the shop was the stolen one. He told his friend that he had found it. His friend asked how he knew. Omar pointed to the colour and location. But he had not checked the serial number, asked the owner or confirmed the report.
@@ -66,7 +64,7 @@ The next day, Omar described the incident to another friend. He noticed that he 
 
 After that, Omar practised asking, 'What do I know, and how do I know it?' He did not stop making quick observations. He simply stopped treating every first impression as a fact. The red bicycle became a small lesson in perception, attention, memory and reasoning. Thinking well, he discovered, was not merely having thoughts. It was examining how those thoughts had been produced.
 
-## Selected Vocabulary
+## Vocabulary
 
 - **Cognition** — <mark>the mental processes involved in acquiring and using knowledge</mark>
 - **Perception** — <mark>the organisation and interpretation of sensory information</mark>
@@ -76,17 +74,3 @@ After that, Omar practised asking, 'What do I know, and how do I know it?' He di
 - **Heuristic** — <mark>a practical mental shortcut used to reach a judgement</mark>
 - **Reasoning** — <mark>the process of drawing conclusions from information</mark>
 - **Interpretation** — <mark>the explanation assigned to information or an event</mark>
-## Concluding Reflection
-
-Human thought is not a single, uninterrupted act of reasoning. It involves perception, attention, memory, emotion, association and judgement. Understanding these processes helps us recognise both the strengths and limitations of our own minds.
-
-### Questions for Reflection
-
-- Which idea in this chapter challenged an assumption you previously held?
-- Where could you apply this idea in an ordinary situation?
-- What evidence would make you revise your current understanding?
-- What is one practical action you can take after reading?
-
-> Understanding grows when curiosity is paired with honesty.
-
-*INK OF THE MIND · CHAPTER 07*
