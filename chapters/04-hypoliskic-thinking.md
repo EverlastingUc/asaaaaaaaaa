@@ -44,8 +44,6 @@ Hypoliskic Thinking is presented as a practice that can be developed through rep
 
 ## A Narrative: Hypoliskic Thinking
 
-*An illustrative fictional story that explores the chapter's central ideas.*
-
 ### The Message
 
 Ravi received a message from his friend Nikhil: 'You never help me. Forget it.' Ravi felt angry. His first impulse was to reply with an insult. His fingers were already moving when he remembered a question from a notebook: 'What might happen after I send this?' He paused. He imagined the argument becoming larger, screenshots being shared and a friendship damaged over a message written in anger.
@@ -66,7 +64,7 @@ The project seemed impossible at first. Ravi and Nikhil divided it into requirem
 
 They completed the project. Later, Ravi wrote down what had happened. He had not predicted the future, read Nikhil's mind or become incapable of mistakes. He had used imagination carefully, asked questions and organised information. He named the sequence Hypoliskic Thinking as a personal framework he wanted to explore further. Its value was not that it made him extraordinary. It helped him become more deliberate, considerate and clear.
 
-## Selected Vocabulary
+## Vocabulary
 
 - **Framework** — <mark>a structured system used to organise ideas or guide analysis</mark>
 - **Anticipation** — <mark>the consideration of events or consequences before they occur</mark>
@@ -76,17 +74,3 @@ They completed the project. Later, Ravi wrote down what had happened. He had not
 - **Perspective simulation** — <mark>the deliberate imagining of another person's circumstances</mark>
 - **Proportionate** — <mark>appropriate in degree to the situation</mark>
 - **Metacognition** — <mark>awareness and evaluation of one's own thinking</mark>
-## Concluding Reflection
-
-Hypoliskic Thinking is presented here as a proposed framework: anticipate consequences, consider another perspective and examine complex information by separating and reconnecting its parts. Its usefulness depends on disciplined imagination, verification and responsible action.
-
-### Questions for Reflection
-
-- Which idea in this chapter challenged an assumption you previously held?
-- Where could you apply this idea in an ordinary situation?
-- What evidence would make you revise your current understanding?
-- What is one practical action you can take after reading?
-
-> Understanding grows when curiosity is paired with honesty.
-
-*INK OF THE MIND · CHAPTER 04*
