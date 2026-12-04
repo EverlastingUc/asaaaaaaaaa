@@ -2,7 +2,7 @@
 
 *Integrating anticipation, perspective and expanded thought into deliberate awareness.*
 
-DESCRIPTION
+**DESCRIPTION**
 
 Mastery in this book does not mean becoming superhuman, predicting every event or controlling the mind perfectly. It means using the three stages deliberately and flexibly when they are useful. A person notices the moment before action, considers another person's perspective and organises complex information without confusing imagination with evidence. Mastery is not a permanent state in which mistakes disappear. It is a capacity to recognise, correct and learn from them.
 
@@ -24,7 +24,7 @@ A powerful thinking method must be guided by ethical limits. Do not use imagined
 
 The three stages can be summarised as: pause before action; imagine another perspective and verify it; divide information, connect it and explore responsibly. Metacognition checks how well these processes are working. The 'freeze' is the symbolic moment in which automatic reaction gives way to deliberate observation. The final achievement is not permanent stillness. It is the ability to return to conscious choice, act when action is needed and keep learning from the result.
 
-STORY
+**STORY**
 
 During a school exhibition, the lights went out and a loud crash came from the science hall. Students began shouting. Some ran towards the exit; others rushed towards the sound. Arjun felt his body become still for a moment. His eyes moved across the room. He noticed a fallen display stand, a broken glass panel and a student sitting on the floor. His first thought was to run forward, but he paused long enough to notice the broken glass and possible danger.
 
@@ -40,11 +40,11 @@ After the exhibition, the teacher asked the students to prepare a short report. 
 
 Arjun kept the note in his notebook. In later situations, he tried to remember that the first interpretation was only a beginning. Sometimes he needed to act immediately; at other times, he needed to listen, investigate or reconsider. The pause itself was not the achievement. The achievement was choosing the response that the situation actually required.
 
-MORAL
+**MORAL**
 
 **Moral:** Mastery is not perfect prediction or the absence of mistakes. It is the disciplined ability to pause, observe, understand, analyse and act responsibly—then learn from the consequences.
 
-VOCABULARY
+**VOCABULARY**
 
 - **Integration** — <mark>the process of combining separate elements into a coherent whole</mark>
 - **Deliberate** — <mark>intentional and carefully considered</mark>
