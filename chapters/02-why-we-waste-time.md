@@ -2,8 +2,6 @@
 
 *Understanding procrastination, distraction, instant gratification, habits and the psychological mechanisms that influence our decisions.*
 
-## The Paradox of Time
-
 Every human being receives something that cannot be recovered.
 
 Time.
@@ -42,8 +40,6 @@ It is also a problem involving attention, motivation, emotion, habits, decision-
 
 To understand it, we must first understand the mind that makes these decisions.
 
-## The Attraction of Immediate Rewards
-
 Imagine that you have two choices.
 
 - Choice A: Study mathematics for one hour and improve your understanding.
@@ -68,8 +64,6 @@ This helps explain why people sometimes repeatedly choose entertainment over imp
 It does not mean that humans are incapable of discipline. It means that delayed rewards can require conscious effort and planning.
 
 **The immediate is often psychologically attractive, even when the future is more important.**
-
-## The Procrastination Mechanism
 
 Procrastination is the voluntary delay of an intended task despite expecting that the delay may create negative consequences.
 
@@ -105,8 +99,6 @@ Instead of simply saying, "Stop being lazy," we can ask:
 
 "What makes this task uncomfortable, and how can I make beginning it easier?"
 
-## The Infinite Distraction
-
 Human attention is limited.
 
 At any given moment, many things compete for it.
@@ -132,8 +124,6 @@ This is why an important question is:
 **Did I decide to spend this time, or did I simply allow the activity to consume it?**
 
 There is nothing inherently wrong with entertainment. The problem occurs when entertainment becomes automatic and displaces activities that you genuinely value.
-
-## The Myth of Multitasking
 
 Many people believe that doing several things simultaneously makes them more productive.
 
@@ -161,8 +151,6 @@ You read it again.
 The notification may have taken only a few seconds, but returning to the original task required additional mental effort.
 
 The solution is not to avoid every interruption. It is to protect periods of focused attention when a task genuinely requires them.
-
-## The Psychology of Habits
 
 Some activities do not require much conscious decision-making.
 
@@ -194,8 +182,6 @@ An alternative is to reduce the number of unnecessary opportunities for distract
 
 Make the desired action easier. Make the unwanted action less automatic.
 
-## The Fear of Failure
-
 Sometimes, people waste time because they are afraid of what might happen if they actually try.
 
 Imagine someone who wants to write a book.
@@ -223,8 +209,6 @@ A person may spend hours planning the perfect beginning instead of writing an im
 The solution is to separate starting from succeeding.
 
 You do not need to produce excellent work immediately. You need to begin producing work that can eventually improve.
-
-## The Illusion of Tomorrow
 
 Tomorrow is one of the most frequently used excuses in human life.
 
@@ -260,8 +244,6 @@ A useful principle is to convert intentions into specific actions.
 
 Do not merely promise yourself a better future. Create a concrete way to begin building it.
 
-## Emotional Time Wastage
-
 Not all wasted time involves entertainment.
 
 Sometimes, we spend hours thinking about situations that have already ended.
@@ -287,8 +269,6 @@ Consider two approaches.
 Approach B does not deny the mistake. It gives the mind a direction.
 
 The objective is not to eliminate emotional thinking. It is to prevent repetitive thoughts from consuming unlimited attention.
-
-## The Difference Between Rest and Waste
 
 There is a dangerous misunderstanding about time management.
 
@@ -320,8 +300,6 @@ A meaningful life includes learning, relationships, rest, curiosity and enjoymen
 
 **The goal is not to use every second. The goal is to use time consciously.**
 
-## The Cost of Comparison
-
 Comparison can also consume enormous amounts of attention.
 
 You see someone who is more successful. Someone who has better marks. Someone who owns expensive things. Someone who appears happier.
@@ -347,8 +325,6 @@ A more useful question is:
 "Am I improving compared with my previous self?"
 
 Comparison can provide information, but it should not become the foundation of your identity.
-
-## Taking Back Control
 
 Understanding why we waste time is only useful if we can apply that understanding.
 
@@ -383,9 +359,6 @@ At the end of the day, ask what consumed your attention and whether that use was
 Guilt without a practical response can become another form of wasted attention.
 
 The objective is to improve your decisions, not punish yourself for being human.
-
-## The Story: The Boy Who Had Tomorrow
-
 
 There was once a student named Arin.
 
@@ -461,8 +434,6 @@ But potential was not producing results.
 
 And the distance between what he imagined and what he actually did was growing.
 
-## The Story: The Missing Hours
-
 One Sunday, Arin decided to examine his behaviour.
 
 He opened his notebook and wrote down everything he had done during the previous day.
@@ -512,8 +483,6 @@ It took longer than he expected.
 But he had completed something.
 
 For the first time in weeks, he had replaced a promise with an action.
-
-## The Story: Today Is the Tomorrow
 
 Several months passed.
 
