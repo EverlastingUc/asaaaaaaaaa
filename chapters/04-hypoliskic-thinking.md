@@ -2,7 +2,7 @@
 
 *Introducing a proposed framework for anticipation, perspective and expanded thought.*
 
-DESCRIPTION
+**DESCRIPTION**
 
 Most people respond to events as they arrive. A sound is heard, a message appears, a person speaks, and a response follows. Reflection can create a small space between stimulus and action. Hypoliskic Thinking is the original framework proposed in this book for deliberately extending that space: anticipating possible consequences, mentally considering another person's position and separating complex information into parts. It is not an established scientific theory. It is a developing personal model that must be tested, clarified and improved.
 
@@ -24,7 +24,7 @@ Three safeguards are essential. First, distinguish observation, inference and im
 
 Hypoliskic Thinking is presented as a practice that can be developed through repetition. Its value should be judged by outcomes: fewer impulsive harms, better perspective-taking, clearer understanding and more thoughtful decisions. It does not grant access to another person's private thoughts or guarantee accurate predictions. The framework is strongest when paired with metacognition, evidence-based reasoning and willingness to admit error. The next chapters examine its stages individually.
 
-STORY
+**STORY**
 
 Ravi received a message from his friend Nikhil: 'You never help me. Forget it.' Ravi felt angry. His first impulse was to reply with an insult. His fingers were already moving when he remembered a question from a notebook: 'What might happen after I send this?' He paused. He imagined the argument becoming larger, screenshots being shared and a friendship damaged over a message written in anger.
 
@@ -40,11 +40,11 @@ Over the next few days, Ravi and Nikhil discussed what had led to the disagreeme
 
 Ravi later noticed that the same method could be used outside arguments. Before making a decision, he could consider likely consequences; when another person was involved, he could ask what that person needed; and when a problem seemed overwhelming, he could divide it into manageable parts. He wrote these steps in his notebook—not as a guarantee of success, but as a reminder to approach situations deliberately.
 
-MORAL
+**MORAL**
 
 **Moral:** Thoughtful reasoning requires more than generating possibilities. It requires distinguishing imagination from evidence, considering consequences, respecting other perspectives and organising information. Hypoliskic Thinking is useful when it produces clearer judgement and more responsible action.
 
-VOCABULARY
+**VOCABULARY**
 
 - **Framework** — <mark>a structured system used to organise ideas or guide analysis</mark>
 - **Anticipation** — <mark>the consideration of events or consequences before they occur</mark>
