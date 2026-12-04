@@ -2,6 +2,8 @@
 
 *The human being as a biological, social, emotional and thinking organism.*
 
+DESCRIPTION
+
 Before asking how the world works, we must ask who is trying to understand it. A human being is not merely a body, a name, a profession or a collection of achievements. A person is a living organism with a nervous system, memories, needs, relationships, emotions and the ability to reflect on experience. Each of these dimensions influences the others. The question 'Who am I?' therefore has no single-sentence answer. It is an investigation that changes as we learn, remember, choose and encounter the world.
 
 Human thought depends on a physical organism. The brain receives signals from the senses, coordinates action and supports memory, language, emotion and reasoning. The body also influences the mind: hunger can affect concentration, sleep loss can affect judgement, and stress can narrow attention. We sometimes speak as if the mind operates independently of the body, but ordinary experience contradicts that picture. Understanding ourselves requires recognising that thinking is embodied. A tired person may reason differently from the same person after adequate rest.
@@ -22,6 +24,8 @@ People can learn new skills, revise beliefs, repair relationships and develop di
 
 For this book, we will treat a human being as an embodied, social, emotional and reflective organism capable of learning, choosing and changing within real constraints. This is a practical working description, not a complete philosophical solution to consciousness or personhood. It gives us a starting point: if people are complex, our judgements should be careful; if people can learn, our conclusions should leave room for growth; if our own minds have limits, we should examine our thinking.
 
+STORY
+
 Mira often believed she understood people quickly. At school she could look at a quiet student and decide that he was arrogant, or see someone make a mistake and decide that the person was careless. She considered herself observant. One rainy afternoon, she visited the town library and found an elderly man struggling to use the computer catalogue. He kept selecting the wrong option. Mira almost smiled, assuming he knew nothing about technology. Then she noticed a notebook beside him, filled with carefully drawn diagrams of bridges and machines.
 
 Mira offered to help. The man introduced himself as Mr. Sen, a retired engineer who had come to find an old technical book. He explained that he had designed structures for decades but had never needed a modern library interface. Mira was surprised. She had mistaken unfamiliarity with one tool for a lack of intelligence. Mr. Sen, in turn, asked Mira what she liked studying. She said physics, though she sometimes felt incapable when mathematics became difficult.
@@ -32,7 +36,15 @@ Before leaving, Mira asked, 'How do you know who someone really is?' Mr. Sen ans
 
 On the way home, Mira remembered classmates she had judged from a distance. She decided to speak to one of them the next day rather than invent a story about him. She also wrote a note to herself: 'I am not only what I did yesterday. I am also what I learn and choose next.' She did not suddenly understand every human being. She understood something more useful: every person, including herself, contains more than can be seen in a glance.
 
-## Vocabulary
+Over the following weeks, Mira began applying this lesson in ordinary situations. When a classmate answered slowly, she resisted the urge to label him unprepared. She asked whether he wanted time to think. When she herself made an error, she stopped describing herself as incapable and instead identified the exact step she needed to practise. These small changes did not make her judgement perfect; they made it more careful.
+
+At the end of the term, Mr. Sen returned to the library to borrow another book. Mira told him about the changes she had tried to make. He listened and reminded her that understanding a person was not a task that could be completed in one conversation. It required attention over time, and sometimes the most honest conclusion was that she did not yet know enough.
+
+MORAL
+
+**Moral:** No individual can be understood through a single impression, achievement or mistake. Human identity is complex and continually developing. We should approach others—and ourselves—with curiosity, intellectual humility and an awareness that growth remains possible.
+
+VOCABULARY
 
 - **Embodied** — <mark>existing or operating through the physical body</mark>
 - **Reconstructive** — <mark>formed again from remembered elements rather than retrieved as an exact copy</mark>
