@@ -6,18 +6,18 @@
 
 ## Read the book
 
-| Chapter | Title | Status |
+| Chapter | Title | Editorial status |
 |---|---|---|
-| 01 | [The Time We Waste Criticising Others](chapters/01-the-time-we-waste-criticising-others.md) | Written |
-| 02 | [Why Do We Waste Time?](chapters/02-why-do-we-waste-time.md) | Written |
-| 03 | [Who Are We?](chapters/03-who-are-we.md) | Written |
-| 04 | [Hypoliskic Thinking](chapters/04-hypoliskic-thinking.md) | Written |
-| 05 | [Hypoliskic Thinking 1](chapters/05-hypoliskic-thinking-1.md) | Written |
-| 06 | [Metacognition](chapters/06-metacognition.md) | Written |
-| 07 | [How We Think](chapters/07-how-we-think.md) | Written |
-| 08 | [Hypoliskic Thinking 2](chapters/08-hypoliskic-thinking-2.md) | Written |
-| 09 | [Hypoliskic Thinking 3](chapters/09-hypoliskic-thinking-3.md) | Written |
-| 10 | [Mastery of Hypoliskic Thinking](chapters/10-mastery-of-hypoliskic-thinking.md) | Written |
+| 01 | [The Time We Waste Criticising Others](chapters/01-the-time-we-waste-criticising-others.md) | Expanded draft |
+| 02 | [Why Do We Waste Time?](chapters/02-why-we-waste-time.md) | Expanded draft |
+| 03 | [Who Are We?](chapters/03-who-are-we.md) | Short draft |
+| 04 | [Hypoliskic Thinking](chapters/04-hypoliskic-thinking.md) | Short draft |
+| 05 | [Hypoliskic Thinking 1](chapters/05-hypoliskic-thinking-1.md) | Short draft |
+| 06 | [Metacognition](chapters/06-metacognition.md) | Short draft |
+| 07 | [How We Think](chapters/07-how-we-think.md) | Draft |
+| 08 | [Hypoliskic Thinking 2](chapters/08-hypoliskic-thinking-2.md) | Short draft |
+| 09 | [Hypoliskic Thinking 3](chapters/09-hypoliskic-thinking-3.md) | Short draft |
+| 10 | [Mastery of Hypoliskic Thinking](chapters/10-mastery-of-hypoliskic-thinking.md) | Short draft |
 
 ## Core idea
 
@@ -38,18 +38,28 @@ Open the [Ink of the Mind website](./index.html). When GitHub Pages is enabled f
 ```text
 .
 ├── index.html
+├── reader.html
+├── reader.js
 ├── style.css
 ├── script.js
 ├── README.md
 └── chapters/
     ├── 01-the-time-we-waste-criticising-others.md
-    └── 02-why-we-waste-time.md
+    ├── 02-why-we-waste-time.md
+    ├── 03-who-are-we.md
+    ├── 04-hypoliskic-thinking.md
+    ├── 05-hypoliskic-thinking-1.md
+    ├── 06-metacognition.md
+    ├── 07-how-we-think.md
+    ├── 08-hypoliskic-thinking-2.md
+    ├── 09-hypoliskic-thinking-3.md
+    └── 10-mastery-of-hypoliskic-thinking.md
 ```
 
-## Writing format
+## Writing standard
 
-Each chapter is planned as **15 pages total**, including its story. The story is integrated into the chapter to illustrate its central ideas. Page labels are editorial structure, not fixed print pagination.
+Each chapter is planned as **15 pages total**, including a **five-page story** that demonstrates the chapter's ideas through a narrative. Page labels are editorial structure, not fixed print pagination. The manuscript should be treated as a draft until the chapter length, story depth, factual claims and final page layout have been reviewed.
 
-## Status
+## Current status
 
-All ten chapter files are now present in the repository. The manuscript remains open to editing, fact-checking and expansion.
+All ten chapter files and the online reader are present. Chapters 01 and 02 are the most developed drafts; Chapters 03–10 still need substantial expansion to meet the intended depth and story length. The manuscript remains open to editing, fact-checking and expansion.
