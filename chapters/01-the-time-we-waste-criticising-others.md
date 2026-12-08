@@ -245,6 +245,28 @@ However, even legitimate criticism should be handled carefully. Do not exaggerat
 
 The aim is to address the problem, not manufacture entertainment from someone's suffering.
 
+## What Is a Joke?
+
+A joke is a form of humour: a statement, story, imitation or situation intended to create amusement, often through surprise, exaggeration, wordplay or an unexpected connection. Jokes can bring people closer, make difficult moments easier and give people a reason to laugh together. Humour itself is not the problem. The important question is what the humour is built upon and what effect it has.
+
+A joke does not become harmless simply because the person telling it says, "I was only joking." Intention matters, but it is not the only thing that matters. If the humour depends on humiliating someone, exposing a personal difficulty or repeatedly targeting something that causes them pain, then the listener's experience cannot be dismissed. A laugh shared by a group may still come at the expense of one person's dignity.
+
+There is a difference between laughing with someone and making someone the object of laughter. In the first case, people share the enjoyment. In the second, one person may be pressured to smile while feeling embarrassed, excluded or hurt. If someone tells you that a joke has hurt them, do not immediately accuse them of having no sense of humour. Listen, consider the impact and, where appropriate, apologise. A person's discomfort is not automatically proof that every joke was malicious, but it is a reason to pause rather than insist that they must accept it.
+
+We should also be careful about making fun of what is new to another person. Something may have happened to us many times; we may have seen it, tried it or learned it so often that it feels ordinary. But another person may be experiencing that very thing for the first time. What is familiar to us can be new, exciting or important to them.
+
+Imagine that you have visited a place ten times. A friend visits it for the first time and feels delighted. Calling their excitement foolish because you have already experienced it would be unfair. Your tenth experience does not make their first experience less meaningful. The same applies to learning a skill, watching a film, understanding a concept, trying a food, achieving a small milestone or discovering something that you may consider simple.
+
+Do not measure another person's happiness only by how familiar the experience is to you. If something makes a person genuinely happy, that happiness can be important to them even when the same thing no longer excites you. Their first time deserves room to be their first time. Let people enjoy discoveries without making them feel foolish for being delighted.
+
+This does not mean that every action must be praised or that humour should disappear. It means we should distinguish playful humour from humiliation. Before making a joke about someone, consider: Is the person enjoying this too? Am I targeting a sensitive difficulty? Would I stop if they asked me to? Is the joke creating shared happiness, or does it require someone else to feel small?
+
+A useful principle is simple:
+
+> **Humour should create a moment of shared enjoyment, not make another person pay for it with their dignity.**
+
+We do not need to mock someone's first experience, excitement, lack of knowledge or personal struggle to prove that we are funny. We can laugh at situations, wordplay, absurd ideas and our own harmless mistakes. We can be humorous without being cruel. And when we realise that a joke has hurt someone, maturity is shown not by defending the joke at any cost, but by caring enough to change our behaviour.
+
 Imagine two people witnessing the same mistake.
 
 Person A thinks: "What an idiot! How could someone do that?"
