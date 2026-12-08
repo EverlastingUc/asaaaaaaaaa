@@ -58,6 +58,33 @@ A useful principle is:
 > **Recognise what you have, respect what others may lack, make thoughtful use of your opportunities, and help when you can—without treating happiness as something you must feel guilty for.**
 
 
+## Love, Commitment and Responsibility in a Relationship
+
+Being in a relationship does not mean that you must stop helping other people. If someone needs help and you are able to offer it, help them. Do not assume that every person deserves less consideration simply because they are not your partner. At the same time, a committed relationship carries a particular responsibility. Your partner should not have to compete constantly for your attention, care or reliability. Give your partner a clear place of importance in your life, especially when they stand beside you through difficult periods. Prioritising your partner does not require treating everyone else as unimportant; it means honouring the commitment you have chosen to make.
+
+It is useful to distinguish between what another person does and what you choose to do. If someone refuses to help when they reasonably could have helped, that may be a poor choice on their part. If you help someone in need, that is a good choice on yours. Their failure does not cancel the value of your action, and your good action does not make you superior to them. Do not turn kindness into a competition or keep a scorecard of who helped whom.
+
+A person's ego may focus on recognition: who noticed, who praised, who remembered. The value of an action is not limited to the applause it receives. Whether or not anyone sees it, helping someone in a genuine need can still be worthwhile. You do not need an audience to act with decency.
+
+However, kindness is not the same as assisting every request. Helping someone does not mean giving them the means to hurt another person. If someone has a weapon and asks you for ammunition, supplying it would not be an act of compassion. The same principle applies more broadly: do not enable violence, abuse, exploitation or deliberate harm in the name of being helpful. Support people in ways that reduce harm, and set boundaries when a request is dangerous. Good intentions must be accompanied by sound judgement.
+
+## Marriage Is a Shared Responsibility
+
+Marriage is not merely a ceremony, a legal status or a public announcement that two people love each other. It is a continuing partnership between two individuals who choose to build a life together. They share responsibilities, make decisions, face uncertainty and influence one another's future. In that sense, two people are not simply living beside each other; they are helping shape the small world they create together.
+
+A love marriage can begin with the advantage that the two people have had an opportunity to know one another before deciding to marry. But knowing someone while dating does not mean knowing every part of them. People continue to change, and marriage introduces responsibilities that may not have appeared during courtship. Before making such a commitment, understand one another's values, expectations, boundaries, financial attitudes, family responsibilities, plans for the future and ways of handling disagreement. Love matters, but so do honesty, compatibility, respect and the ability to solve problems together.
+
+Marriage and divorce are discussed more openly in many societies today, and separation is not always evidence that people treated commitment lightly. Some marriages end because of incompatibility, betrayal, abuse, changing circumstances or problems that could not be resolved. Divorce should not be mocked, and remaining in a harmful relationship should not be presented as proof of loyalty. At the same time, marriage should not be entered casually, as though a serious promise can be abandoned whenever ordinary difficulties appear. Both entering and leaving a marriage deserve thought, honesty and responsibility.
+
+If you love someone and choose to make a lifelong commitment, take that commitment seriously. Communicate instead of expecting your partner to read your mind. Be faithful to the agreements you have made. Share responsibilities rather than leaving them to one person. Apologise when you are wrong, listen when your partner is hurt, and work on problems before resentment becomes the only language between you.
+
+If you do not want marriage or do not genuinely want a committed relationship, be honest about that. Do not promise a future merely to keep someone attached to you. It is kinder to communicate your intentions clearly than to create expectations you have no intention of fulfilling. Love should not be used as a performance, a tool of control or a temporary convenience.
+
+A useful principle is:
+
+> **Help others with compassion, prioritise the commitment you have chosen, and never confuse kindness with enabling harm. Love sincerely; make promises carefully; and honour them through consistent action.**
+
+
 **STORY**
 
 Mira often believed she understood people quickly. At school she could look at a quiet student and decide that he was arrogant, or see someone make a mistake and decide that the person was careless. She considered herself observant. One rainy afternoon, she visited the town library and found an elderly man struggling to use the computer catalogue. He kept selecting the wrong option. Mira almost smiled, assuming he knew nothing about technology. Then she noticed a notebook beside him, filled with carefully drawn diagrams of bridges and machines.
