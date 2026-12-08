@@ -81,6 +81,210 @@ These categories are not interchangeable. Knowing a preference does not grant pe
 **Ethical alternative:** Learn what people enjoy so you can communicate respectfully, remember what matters to them and build genuine connection. Give sincere compliments, ask rather than assume, protect private information and accept that the other person remains free to disagree or make a different choice. The purpose of understanding a person should be better communication, not ownership of their decisions.
 
 
+## A Catalogue of Manipulation: Major Forms and Common Tactics
+
+Manipulation is not a single technique. It is a broad term for attempts to influence another person's thoughts, emotions, choices or behaviour through hidden pressure, deception, exploitation or an unfair imbalance of information and power. The categories below are a practical study guide, not a universally accepted scientific classification. They overlap: one incident may involve several tactics at once.
+
+It is also important to distinguish manipulation from ordinary influence. Honest persuasion presents reasons openly and leaves room for refusal. Healthy negotiation allows both sides to express their interests. Manipulation becomes a concern when someone conceals important information, manufactures pressure, exploits vulnerability or tries to undermine another person's ability to make a free and informed choice.
+
+### 1. Emotional Manipulation
+
+This form attempts to influence decisions by exploiting feelings.
+
+- **Guilt-tripping:** making someone feel responsible or morally bad in order to pressure them into doing something.
+- **Shame induction:** attacking a person's worth or identity to make them comply.
+- **Fear-based pressure:** using threats, intimidation or exaggerated danger to control a decision.
+- **Emotional blackmail:** making affection, safety, approval or contact conditional on obedience.
+- **Playing the victim:** presenting oneself as helpless or wronged to avoid accountability or obtain compliance; genuine victimhood should not automatically be dismissed.
+- **Pity manipulation:** deliberately provoking sympathy to obtain an advantage.
+- **Jealousy induction:** deliberately provoking jealousy to create insecurity or influence behaviour.
+- **Affection withdrawal:** withholding warmth or affection as punishment or leverage.
+- **Love bombing:** overwhelming someone with attention, praise or declarations of affection, sometimes to accelerate attachment and later gain control.
+- **Intermittent reinforcement:** alternating approval and rejection unpredictably, which can make another person persistently seek approval.
+- **Emotional invalidation:** dismissing or ridiculing someone's feelings so that they doubt whether their reactions are legitimate.
+
+### 2. Verbal and Conversational Manipulation
+
+These tactics use language, framing and conversation structure to distort understanding or gain an unfair advantage.
+
+- **Gaslighting:** a repeated pattern of denying, distorting or rewriting events to make someone doubt their memory, perception or judgement. A simple disagreement or mistaken recollection is not automatically gaslighting.
+- **Blame-shifting:** redirecting responsibility for one's own conduct onto another person.
+- **Deflection:** changing the subject to avoid addressing a legitimate question or concern.
+- **Word twisting:** deliberately misrepresenting what another person said.
+- **Loaded questions:** framing a question around an unproven assumption, making either answer appear to concede something.
+- **False dilemma:** presenting only two choices when more possibilities exist.
+- **Moving the goalposts:** changing the standard of success after the other person has met the original standard.
+- **Whataboutism:** avoiding criticism by pointing to another person's unrelated conduct.
+- **Personal attacks (ad hominem):** attacking the speaker instead of addressing the argument.
+- **Selective quotation:** removing context so that someone's statement appears to mean something different.
+- **Circular argument:** repeating a claim as its own justification instead of providing independent support.
+- **Strategic ambiguity:** remaining deliberately unclear so that a person can later deny what they implied or promised.
+- **DARVO:** a response pattern involving Deny, Attack, and Reverse Victim and Offender; it can be used to evade accountability, though the label should be applied carefully and not as a substitute for examining evidence.
+- **False apology:** saying sorry without acknowledging the action, accepting responsibility or making a genuine effort to change.
+- **Non-apology:** statements such as 'I'm sorry you feel that way' that express regret about the other person's reaction without necessarily accepting responsibility.
+
+### 3. Relationship and Attachment Manipulation
+
+These patterns exploit trust, intimacy, attachment or fear of losing a relationship.
+
+- **Silent treatment:** deliberately refusing communication to punish or control, distinct from taking a clearly communicated break to calm down.
+- **Stonewalling:** shutting down or refusing to engage in a discussion; it may arise from overwhelm, but becomes harmful when used persistently to avoid accountability or control the other person.
+- **Triangulation:** bringing a third person into a conflict or relationship dynamic to create rivalry, insecurity or pressure.
+- **Isolation:** weakening someone's access to friends, family or independent support.
+- **Possessive control:** treating a partner as property and restricting their ordinary freedom.
+- **Threats of abandonment:** repeatedly threatening to leave in order to force compliance.
+- **Break-up threats as leverage:** using the possibility of ending a relationship to win unrelated disagreements.
+- **Commitment pressure:** pushing someone into a relationship, marriage or major decision before they are ready.
+- **Future faking:** making elaborate promises about a shared future without a genuine intention to follow through.
+- **Breadcrumbing:** giving occasional, minimal attention to keep someone emotionally invested without offering a clear or reciprocal relationship.
+- **Hoovering:** attempting to draw someone back into a harmful relationship after separation, often by promises, affection or appeals to guilt.
+- **Devaluation and idealisation cycles:** alternating intense praise with contempt or rejection.
+- **Boundary testing:** repeatedly pushing small limits to see whether a person's refusal will be respected.
+- **Using private disclosures as leverage:** turning information shared in confidence into a threat, insult or bargaining tool.
+
+### 4. Cognitive and Perceptual Manipulation
+
+These tactics aim to distort how a person interprets evidence, events or their own judgement.
+
+- **Misinformation:** sharing false or inaccurate information, whether knowingly or carelessly.
+- **Disinformation:** deliberately creating or spreading false information to deceive.
+- **Information overload:** flooding someone with excessive material so that important details become difficult to evaluate.
+- **Selective presentation:** showing only the evidence that supports a desired conclusion.
+- **Cherry-picking:** choosing favourable examples while ignoring relevant contrary evidence.
+- **Confirmation-bias exploitation:** presenting information that reinforces what someone already believes.
+- **Framing manipulation:** describing the same facts in a slanted way to push a particular interpretation.
+- **False consensus:** suggesting that everyone agrees when meaningful disagreement exists.
+- **False certainty:** presenting a guess, prediction or disputed claim as established fact.
+- **Scapegoating:** assigning broad blame to one person or group to distract from more complex causes.
+- **Conspiracy framing:** using unsupported hidden-agent explanations to make ordinary evidence seem part of a secret plot.
+- **Manufactured urgency:** creating an artificial deadline so that someone has little time to verify a claim.
+- **Anchoring exploitation:** using an initial number or claim to distort later judgement.
+- **Decoy effect:** introducing an inferior option to make a preferred option appear more attractive.
+- **Sunk-cost pressure:** using past investment of time, money or emotion to pressure someone to continue.
+- **Normalisation:** gradually presenting increasingly harmful conduct as ordinary or acceptable.
+
+### 5. Social and Group Manipulation
+
+These patterns use group belonging, reputation, status or social pressure.
+
+- **Peer pressure:** using the desire to fit in to influence someone's behaviour.
+- **Groupthink:** discouraging disagreement so that a group appears more unanimous than it really is.
+- **Social exclusion:** threatening or imposing exclusion to obtain compliance.
+- **Public shaming:** using humiliation before an audience to punish or silence someone.
+- **Reputation manipulation:** spreading selective or false claims to shape how others perceive a person.
+- **Smear campaign:** repeatedly spreading damaging claims, sometimes false or misleading, to undermine someone's credibility.
+- **Rumour-spreading:** circulating unverified claims that influence social judgement.
+- **Bandwagon pressure:** implying that a belief or action must be correct because many people supposedly support it.
+- **Authority appeal:** demanding acceptance because of a person's title or status rather than the quality of evidence.
+- **Cultic influence:** using high-control group dynamics, dependency, isolation and unquestionable leadership.
+- **Scapegoating within a group:** making one member carry blame for shared or systemic problems.
+- **In-group/out-group pressure:** encouraging hostility or unquestioning loyalty by dividing people into 'us' and 'them'.
+
+### 6. Behavioural and Reward-Based Manipulation
+
+These methods attempt to shape actions through rewards, punishments and repeated patterns.
+
+- **Reward conditioning:** making approval or benefits dependent on desired behaviour.
+- **Punishment conditioning:** using unpleasant consequences to discourage a behaviour.
+- **Intermittent rewards:** giving rewards unpredictably, which can sustain repeated attempts to obtain them.
+- **Moving rewards:** continually changing what someone must do to receive promised approval or benefit.
+- **Withholding necessities:** restricting essential resources to force compliance; this can be abusive and dangerous.
+- **Learned helplessness induction:** repeatedly making a person feel that their actions cannot change outcomes, potentially reducing their willingness to act.
+- **Habit exploitation:** taking advantage of an established routine or dependency.
+- **Commitment escalation:** encouraging increasingly large commitments after a person has made a small initial one.
+
+### 7. Situational, Environmental and Structural Manipulation
+
+These forms change the conditions in which choices are made.
+
+- **Choice architecture manipulation:** arranging options so that one choice is disproportionately likely, especially when the arrangement is hidden or misleading.
+- **Restricted choice:** removing reasonable alternatives so that a person feels forced into a particular decision.
+- **Manufactured scarcity:** falsely claiming that an item, opportunity or offer is nearly unavailable.
+- **Artificial deadlines:** imposing time pressure without a legitimate reason.
+- **Environmental pressure:** using noise, discomfort, crowding, location or setting to affect judgement.
+- **Dependency creation:** making someone reliant on one person or organisation for money, information, access or support.
+- **Gatekeeping:** controlling access to opportunities or resources in an unfair or undisclosed way.
+- **Procedural obstruction:** making a process unnecessarily difficult so that someone gives up or accepts an unfavourable outcome.
+- **Hypo Manipulation:** the proposed concept in this book in which an influencer attempts to alter the surrounding people, events and circumstances rather than directly approaching the intended target. This is an original working term, not an established psychological category.
+
+### 8. Financial and Material Manipulation
+
+These tactics use money, property, work or access to resources as leverage.
+
+- **Financial control:** restricting another person's access to money or financial information to limit their independence.
+- **Economic abuse:** controlling, exploiting or sabotaging someone's financial resources, work or ability to support themselves.
+- **Debt pressure:** using loans, debts or financial obligations to demand unrelated compliance.
+- **Bait-and-switch:** advertising one offer and then substituting a materially different one.
+- **Hidden-cost manipulation:** concealing fees or conditions until someone is committed.
+- **Exploitative bargaining:** taking advantage of severe need or unequal power to impose unfair terms.
+- **Resource withholding:** withholding money, transport, documents or other resources to control another person's choices.
+
+### 9. Identity, Belief and Ideological Manipulation
+
+These patterns influence a person's self-concept, values or worldview.
+
+- **Identity exploitation:** using someone's identity or need for belonging to pressure them.
+- **Ideological conditioning:** repeatedly presenting a worldview while discouraging independent examination.
+- **Indoctrination:** teaching beliefs in a way that discourages questioning and alternative evidence.
+- **Moral blackmail:** claiming that disagreement proves someone is evil, disloyal or morally defective.
+- **Purity tests:** continually raising the standard of loyalty or ideological correctness.
+- **Identity-based shame:** using a person's background or group membership to silence or control them.
+- **Manufactured enemy narratives:** portraying a person or group as an existential threat without adequate evidence.
+
+### 10. Digital and Technological Manipulation
+
+These patterns use online systems, interfaces, data or digital communication.
+
+- **Dark patterns:** interface designs that trick or pressure users into choices they might not otherwise make.
+- **Phishing and pretexting:** deceptive messages or invented identities used to obtain information or access.
+- **Impersonation:** pretending to be another person or trusted organisation.
+- **Deepfake deception:** using synthetic audio, images or video to misrepresent events or identity.
+- **Algorithmic amplification:** systems disproportionately promoting content that captures attention or provokes reactions.
+- **Engagement bait:** content designed to provoke clicks, comments or emotional responses rather than inform.
+- **Astroturfing:** disguising coordinated promotion as spontaneous public support.
+- **Fake reviews and testimonials:** inventing customer experiences to influence decisions.
+- **Harassment campaigns:** coordinating repeated abuse to intimidate or silence someone.
+- **Doxxing threats:** threatening to expose private information to intimidate or control.
+
+### 11. Sexual and Bodily Coercion
+
+This category concerns violations of bodily autonomy and consent.
+
+- **Sexual coercion:** using pressure, threats, manipulation or exploitation to obtain sexual activity without freely given consent.
+- **Reproductive coercion:** interfering with another person's reproductive choices through pressure, sabotage or control.
+- **Consent manipulation:** exploiting confusion, intoxication, fear, dependency or power imbalance so that apparent agreement is not freely given.
+- **Body shaming as control:** attacking someone's body or appearance to restrict their confidence or choices.
+
+These are serious harms, not ordinary persuasion techniques. Consent must be voluntary, informed and reversible.
+
+### 12. Institutional and Political Manipulation
+
+These forms operate through organisations, public communication or unequal institutional power.
+
+- **Propaganda:** organised communication designed to shape public attitudes, often through selective or emotionally charged presentation.
+- **Censorship as control:** suppressing information or viewpoints to restrict what people can know or discuss.
+- **Manufactured consent:** creating the appearance of public agreement through managed information and limited alternatives.
+- **Vote or participation intimidation:** using threats, pressure or deception to interfere with free participation.
+- **Regulatory capture:** allowing an institution intended to regulate an industry to become unduly influenced by that industry.
+- **Institutional gaslighting:** repeatedly denying or obscuring documented problems in ways that undermine people's confidence in their own experience.
+- **Bureaucratic intimidation:** using complex procedures, authority or threats of penalty to discourage legitimate complaints.
+
+### How to Recognise a Manipulative Pattern
+
+A single uncomfortable interaction does not prove manipulation. Look for repeated behaviour, context and impact. Ask:
+
+1. Is important information being hidden or distorted?
+2. Is someone using fear, guilt, shame, affection or dependency to pressure a decision?
+3. Can the person safely say no?
+4. Are the rules or expectations being changed after the fact?
+5. Is the person being separated from independent advice or support?
+6. Does the pattern repeatedly benefit the influencer while reducing another person's autonomy?
+
+The labels in this catalogue should not be used as casual diagnoses. A person may make a mistake, remember an event differently or need space without deliberately manipulating anyone. Assess observable behaviour, frequency, context, evidence and consequences before applying a label.
+
+**Central principle:** Understanding manipulation should make people harder to deceive and more careful with the power they hold. Knowledge of a tactic is not permission to use it against someone.
+
+
 **STORY**
 
 Ravi received a message from his friend Nikhil: 'You never help me. Forget it.' Ravi felt angry. His first impulse was to reply with an insult. His fingers were already moving when he remembered a question from a notebook: 'What might happen after I send this?' He paused. He imagined the argument becoming larger, screenshots being shared and a friendship damaged over a message written in anger.
