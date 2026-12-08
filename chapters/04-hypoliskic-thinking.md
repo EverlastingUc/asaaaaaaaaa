@@ -24,6 +24,42 @@ Three safeguards are essential. First, distinguish observation, inference and im
 
 Hypoliskic Thinking is presented as a practice that can be developed through repetition. Its value should be judged by outcomes: fewer impulsive harms, better perspective-taking, clearer understanding and more thoughtful decisions. It does not grant access to another person's private thoughts or guarantee accurate predictions. The framework is strongest when paired with metacognition, evidence-based reasoning and willingness to admit error. The next chapters examine its stages individually.
 
+## Hypo Manipulation
+
+**Hypo Manipulation** is a proposed concept describing an attempt to influence a target indirectly by changing the events, people, information and circumstances around that target, rather than approaching or persuading the target directly. The person attempting the manipulation leaves the target apparently outside the process while trying to shape the environment in which the target makes decisions. The intended result is that the target's choices change because the surrounding situation has been altered.
+
+The defining rule of this concept is:
+
+> **The target is never manipulated directly; the surrounding environment is manipulated instead.**
+
+This rule describes the method; it does not make the method ethical. The people surrounding the target are individuals with their own judgement, feelings and freedom. Deceiving them, pressuring them or treating them as instruments is still manipulation. Indirect influence does not become harmless merely because the intended target is not directly contacted.
+
+### A Relationship Example
+
+Suppose a person loves someone and a third party wants to prevent the relationship. Instead of speaking to the person in love, the third party attempts to influence the person they love—for example, by trying to make that person consistently oppose the relationship. The target may experience repeated rejection without knowing that someone else has been interfering in the situation.
+
+This example illustrates the proposed structure: the target is not directly approached, while the surrounding social environment is deliberately altered. It does not demonstrate that the target's decisions can be fully controlled. The other person may reject the interference, change their mind, or make an independent choice. Human beings are not predictable switches, and no arrangement of circumstances guarantees a particular decision.
+
+### Suspense and Uncertainty
+
+The concept also proposes that keeping the people involved in suspense may make the manipulation feel stronger. Suspense here means that participants do not have a clear understanding of what is happening or what may happen next. This can create uncertainty, tension and confusion. However, suspense is not proof of greater control. It can also produce distrust, anxiety, misunderstandings and lasting damage to relationships. The more people are kept uninformed or deceived, the greater the risk that the situation will harm everyone involved.
+
+### Analysis and Ethical Boundary
+
+Hypo Manipulation should be studied as a model of indirect influence, information asymmetry and social-system interference—not as a recommendation for controlling people. Its analysis should ask four questions:
+
+- **Who is influencing the situation?** Identify the person or group attempting to shape events.
+- **Who is being influenced?** Include both the intended target and the people around them.
+- **What is being changed?** Separate changes to information, relationships, incentives, opportunities and circumstances.
+- **Who has lost the ability to make an informed choice?** Examine whether anyone is being deceived, pressured or denied meaningful consent.
+
+There is a crucial distinction between arranging circumstances and manipulating people. Planning a surprise celebration changes the environment without taking away someone's meaningful choices. Secretly spreading false information to break two people apart attempts to control their decisions through deception. Both involve indirect effects, but their intentions, methods and consequences are fundamentally different.
+
+A responsible person should not use this concept to sabotage relationships, isolate someone, manufacture rejection or make others act against their own judgement. If a relationship raises genuine concerns, communicate honestly and allow the people involved to decide for themselves. Understanding indirect influence is useful because it helps people recognise when their choices may be shaped by hidden pressures—and protect their ability to make informed decisions.
+
+**Central distinction:** Hypo Manipulation describes an attempt to control a person's choices by altering the world around them. It may influence decisions, but it cannot guarantee control over another human being. Its study is most valuable when it helps us identify covert influence, understand its consequences and defend personal autonomy.
+
+
 **STORY**
 
 Ravi received a message from his friend Nikhil: 'You never help me. Forget it.' Ravi felt angry. His first impulse was to reply with an insult. His fingers were already moving when he remembered a question from a notebook: 'What might happen after I send this?' He paused. He imagined the argument becoming larger, screenshots being shared and a friendship damaged over a message written in anger.
