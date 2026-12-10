@@ -285,9 +285,9 @@ The labels in this catalogue should not be used as casual diagnoses. A person ma
 **Central principle:** Understanding manipulation should make people harder to deceive and more careful with the power they hold. Knowledge of a tactic is not permission to use it against someone.
 
 
-## HYPOGAMY — Deliberate Separation of Mental and Physical Tasks
+## HYPOLISKIC HYPOGAMY (HYPOGAMY) — Deliberate Separation of Mental and Physical Tasks
 
-**HYPOGAMY**, as the term is used in this book, describes an attempt to direct the mind and body towards two different tasks at the same time. The mind concentrates on Task A, while the body carries out Task B. Instead of consciously thinking through every physical action, a person allows a familiar or practised activity to continue while directing deliberate attention elsewhere.
+**Hypoliskic Hypogamy**, shortened to **Hypogamy**, as the term is used in this book, describes an attempt to direct the mind and body towards two different tasks at the same time. The mind concentrates on Task A, while the body carries out Task B. Instead of consciously thinking through every physical action, a person allows a familiar or practised activity to continue while directing deliberate attention elsewhere.
 
 For example, a person might mentally plan an essay while walking along a familiar, safe route. The mind is occupied with the essay, while the body performs the well-practised movements of walking. Another example might be mentally rehearsing a speech while carrying out a simple, familiar household task.
 
@@ -314,7 +314,7 @@ To make this concept precise, investigate:
 
 **Terminology note:** The word *hypogamy* already has an established sociological meaning related to marriage to a person of lower social or socioeconomic status. The definition in this book is a proposed personal use of the word, not its accepted scientific meaning. It should not be confused with established terms such as divided attention, dual-task performance or cognitive-motor interference.
 
-**Working definition:** Hypogamy is the proposed practice of directing conscious thought towards one task while the body performs a different task, with the degree of separation limited by attention, skill and safety.
+**Working definition:** Hypoliskic Hypogamy (Hypogamy) is the proposed practice of directing conscious thought towards one task while the body performs a different task, with the degree of separation limited by attention, skill and safety.
 
 
 **STORY**
