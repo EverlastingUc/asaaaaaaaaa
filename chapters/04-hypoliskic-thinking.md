@@ -285,6 +285,38 @@ The labels in this catalogue should not be used as casual diagnoses. A person ma
 **Central principle:** Understanding manipulation should make people harder to deceive and more careful with the power they hold. Knowledge of a tactic is not permission to use it against someone.
 
 
+## HYPOGAMY — Deliberate Separation of Mental and Physical Tasks
+
+**HYPOGAMY**, as the term is used in this book, describes an attempt to direct the mind and body towards two different tasks at the same time. The mind concentrates on Task A, while the body carries out Task B. Instead of consciously thinking through every physical action, a person allows a familiar or practised activity to continue while directing deliberate attention elsewhere.
+
+For example, a person might mentally plan an essay while walking along a familiar, safe route. The mind is occupied with the essay, while the body performs the well-practised movements of walking. Another example might be mentally rehearsing a speech while carrying out a simple, familiar household task.
+
+The central structure is:
+
+- **Mental task (A):** the subject receiving deliberate thought and attention.
+- **Physical task (B):** the activity being performed by the body.
+- **Attention allocation:** the way mental resources are divided between the two tasks.
+- **Coordination:** the degree to which thought and physical action remain aligned or operate independently.
+
+The phrase 'lose coordination' needs careful interpretation. If it means that the mind and body are intentionally occupied with different tasks, the concept can be studied as divided attention or cognitive-motor dual-tasking. If it means an actual loss of bodily control, balance or awareness, that is not a goal or a safe technique. The body does not become independent of the brain: physical actions still depend on nervous-system activity, and demanding tasks can interfere with one another.
+
+This distinction matters because not every pair of tasks can be performed safely or effectively at once. A familiar, low-risk movement may require little conscious attention, whereas driving, crossing a busy road, handling machinery, cooking with sharp tools or performing a complex physical manoeuvre requires attention to the environment. Dividing attention can slow reactions and increase errors. A person should never deliberately reduce awareness or physical control in order to test this concept in a dangerous situation.
+
+### Questions for Further Development
+
+To make this concept precise, investigate:
+
+1. How familiar must Task B be before it can be performed with less conscious attention?
+2. How much attention does Task A require?
+3. Does performance on either task become slower or less accurate?
+4. Can the person switch attention between A and B without losing track?
+5. Which combinations are safe, and which require full attention?
+
+**Terminology note:** The word *hypogamy* already has an established sociological meaning related to marriage to a person of lower social or socioeconomic status. The definition in this book is a proposed personal use of the word, not its accepted scientific meaning. It should not be confused with established terms such as divided attention, dual-task performance or cognitive-motor interference.
+
+**Working definition:** Hypogamy is the proposed practice of directing conscious thought towards one task while the body performs a different task, with the degree of separation limited by attention, skill and safety.
+
+
 **STORY**
 
 Ravi received a message from his friend Nikhil: 'You never help me. Forget it.' Ravi felt angry. His first impulse was to reply with an insult. His fingers were already moving when he remembered a question from a notebook: 'What might happen after I send this?' He paused. He imagined the argument becoming larger, screenshots being shared and a friendship damaged over a message written in anger.
